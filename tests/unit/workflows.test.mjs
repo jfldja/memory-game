@@ -242,6 +242,21 @@ describe('工作流程', () => {
     ]);
   });
 
+  // ───── v0.8（PR-1e，DQ-16 採 (a)；spec.md 12.8.2、12.8.4；module-test-standards.md M13）─────
+
+  test('package.json v0.8：test:unit 逐字固定為雙引號 glob；所有 script 都不含單引號（cmd.exe 不把單引號當引號）', () => {
+    const { scripts } = JSON.parse(readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+    assert.equal(scripts['test:unit'], 'node --test "tests/unit/**/*.test.mjs" "tests/acceptance/unit/**/*.test.mjs"');
+    for (const [name, value] of Object.entries(scripts)) assert.ok(!value.includes("'"), `${name}：${value}`);
+  });
+
+  test('.gitattributes v0.8：去除空行與 # 註解行後，依序恰為規定的兩行', () => {
+    const rules = readFileSync(path.join(ROOT, '.gitattributes'), 'utf8')
+      .split('\n')
+      .filter((l) => l !== '' && !l.startsWith('#'));
+    assert.deepEqual(rules, ['* text=auto eol=lf', '*.png binary']);
+  });
+
   test('playwright.config.mjs：自訂 reporter、一般 project 只執行 *.spec.mjs、CI 禁止 .only、不重試（spec.md 12.3）', () => {
     const c = readFileSync(path.join(ROOT, 'playwright.config.mjs'), 'utf8');
     assert.match(c, /reporter: \[\['list'\], \['\.\/scripts\/acceptance-reporter-pw\.mjs', \{ outputFile: RESULTS_FILE \}\]\]/);

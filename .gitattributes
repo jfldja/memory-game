@@ -1,0 +1,3 @@
+# 文字檔一律以 LF 存入與取出，不受各電腦的 core.autocrlf 影響（docs/design/spec.md 12.8.2）
+* text=auto eol=lf
+*.png binary
