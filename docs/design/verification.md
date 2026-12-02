@@ -2,8 +2,8 @@
 
 | 項目 | 內容 |
 |---|---|
-| 版本 | 0.7（新增 2.8：CI 外部相依的逾時與穩定性，DQ-15 的依據；含選項 (g) 的 macOS 執行器查證與 PR #6 實測、D-macOS 的重現、(g′)＋(c) 的 PR #7 實測與快取安全性查證；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）；DQ-15 採 (g′)＋(c)＋(a)＋(e)））；0.6.1（2.7 補 node:test 子測試的實測）；0.6（新增 2.7：PR-1b 合併後的平台狀態與 GFM 渲染實測，DQ-14 的依據）；0.5（`review-record` 的必要檢查改在 PR-1b 設定；PR-1 合併後的平台狀態紀錄） |
-| 日期 | 2026-11-18（查證日期 2026-11-04；第 2.6 節為 2026-11-09、第 2.7 節為 2026-11-10 以 API 讀取與本機實測；第 2.8 節為 2026-11-18 讀取官方文件原始檔與 API） |
+| 版本 | 0.8（新增 2.9：Windows 本機測試的實測；v0.8 已簽核（2026-12-03 00:58（Asia/Taipei）））；0.7（新增 2.8：CI 外部相依的逾時與穩定性，DQ-15 的依據；含選項 (g) 的 macOS 執行器查證與 PR #6 實測、D-macOS 的重現、(g′)＋(c) 的 PR #7 實測與快取安全性查證；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）；DQ-15 採 (g′)＋(c)＋(a)＋(e)））；0.6.1（2.7 補 node:test 子測試的實測）；0.6（新增 2.7：PR-1b 合併後的平台狀態與 GFM 渲染實測，DQ-14 的依據）；0.5（`review-record` 的必要檢查改在 PR-1b 設定；PR-1 合併後的平台狀態紀錄） |
+| 日期 | 2026-12-03（查證日期 2026-11-04；第 2.9 節為 2026-12-03 本機實測；第 2.6 節為 2026-11-09、第 2.7 節為 2026-11-10 以 API 讀取與本機實測；第 2.8 節為 2026-11-18 讀取官方文件原始檔與 API） |
 | 撰寫 | 設計 agent |
 | 依據 | docs/requirements.md v1.1（Q4、Q6 與查證相關內容與 v1.0 相同）第 12 節 Q4、Q6；第 8.2 節 A-1、A-2；第 8.4 節 |
 | 查證方式 | 2026-11-04 以 WebSearch／WebFetch 讀取 docs.github.com 官方頁面；工具授權讀取本機安裝檔的 LICENSE。部分官方頁面因本工作階段的網路允許清單無法擷取，於該列標明「未查證」 |
@@ -289,6 +289,31 @@ PR #7 實測（統籌 agent 紀錄 comment 6972670675；ci 執行 44262943300 at
 
 **未查證、須在 PR-1d（合併前）或探測 PR D（合併後）實測（DQ-15 已決定採 (g′)＋(c)＋(a)＋(e)）：** job 因 `timeout-minutes` 中止時的結論值與「重跑失敗的 job」是否涵蓋它（PR-1d 的暫時 commit）；`timeout-minutes` 是否包含排隊時間；新 PR 從 main 範圍的快取命中（探測 PR D）；macOS 排隊的長期分布；macOS 上 NFR-3、NFR-5、NFR-6（PR-4）；`actions/cache` v6.1.0 的發布日期、快取中瀏覽器的完整性驗證、`npm ci` 與 `setup-node` 的網路存取（不阻擋 PR-1d，列為殘餘風險）。未採用的選項 (b)、(d)、(g) 的未查證項目（apt 重試時沿用下載、MCR 映像與拉取時間、執行器 uid、`--with-deps` 在 macOS 上的行為）不再需要實測。
 
+### 2.9 Windows 本機測試（v0.8，2026-12-03；spec.md 12.8 的依據）
+
+環境：Windows 11、Node.js 24.21.0、npm 11.19.0、git 2.55.0.windows.5、可建立符號連結；在版本庫以外的暫存目錄以 main 99b0d65 的 clone 實驗。測試數依序為 總數／通過／失敗／略過；指令為 `npm run test:unit` 或以相同兩個 glob 直接執行 `node --test`。「三項修正」指 spec.md 12.8.2 第 1～3 點。
+
+| 查證 | 結果 | 狀態 |
+|---|---|---|
+| npm 在 Windows 使用的 shell | `npm config get shell` 為 `C:\Windows\system32\cmd.exe`，`script-shell` 為 `null` | 實測 |
+| script 中的引號 | 以印出 `argv` 的最小 script：單引號 → `["'a/**'"]`（引號保留）；雙引號 → `["a/**"]` | 實測 |
+| 現行 `npm run test:unit` | 0／0／0／0，結束碼 0 | 實測 |
+| `node --test "nope/**/*.test.mjs"`（沒有對應檔案） | 結束碼 0 | 實測 |
+| 直接 `node --test`（LF，未修改） | 530／524／1／5；`ERR_UNSUPPORTED_ESM_URL_SCHEME`，`Received protocol 'c:'`（暫存目錄在 C 槽） | 實測 |
+| 只改 `test:unit` 為跳脫雙引號 | 530／524／1／5，結束碼 1 | 實測 |
+| 再把 `REPORTER` 改為 `file://` 網址 | 530／525／0／5，結束碼 0；Git Bash 與 PowerShell 啟動 npm 結果相同 | 實測 |
+| 同上，`--script-shell` 指定 Git 的 `bash.exe`（POSIX 引號規則） | 530／525／0／5，結束碼 0 | 實測 |
+| `core.autocrlf=true` 的 clone、未修改、直接 `node --test` | 78 個文字檔 `i/lf w/crlf`；530／498／27／5（上述 reporter 的 1 個以外多出 26 個） | 實測 |
+| 加入 `.gitattributes` 後 `git add --renormalize .` | 只有 `.gitattributes` 為變更 | 實測 |
+| 含三項修正的 commit 以 `core.autocrlf=true` 新 clone | 79 個 `w/lf`、3 個 PNG `-text`，`git status` 乾淨；PNG 抽 1 個與原檔位元組相同；530／525／0／5 | 實測 |
+| 既有 CRLF clone `git pull` 到含 `.gitattributes` 的 commit | 未變更的 76 個檔仍為 CRLF，`git status` 乾淨；`git checkout -- .` 不改寫；`git rm -r -q --cached .` 加 `git reset --hard` 後全部 LF | 實測 |
+| 其他 npm script | `build`、`check:ids` 正常；`test:e2e` 三引擎 9 通過、177 略過、0 失敗；`serve`、`serve:src`、`test:e2e:realtime` 只讀內容確認，未以 npm 執行（`serve.mjs` 已由 Playwright 的 `webServer` 啟動） | 實測／閱讀 |
+| ci.yml `unit` job 第 2、3 步在 Git Bash（含三項修正） | 20 個測試 0 失敗；`acceptance-results：通過`（通過 15、略過 5） | 實測 |
+| M13「v0.8 補充」的 2 個測試（原型） | 修正後通過；改回單引號、刪除 `eol=lf` 各使 1 個失敗 | 實測 |
+| `--test-reporter` 的值 | Node.js 文件：「should be a string like one used in an `import()` in JavaScript code」 | 已查證（<https://raw.githubusercontent.com/nodejs/node/main/doc/api/test.md>） |
+| `text=auto`、`eol=lf` | Git 文件：「When `text` is set to "auto", Git decides by itself whether the file is text or binary.」「This setting uses the same line endings in the working directory as in the index when the file is checked out.」 | 已查證（<https://raw.githubusercontent.com/git/git/master/Documentation/gitattributes.adoc>） |
+| Windows 上的 Node.js 22；Linux、macOS 上的修正 | 未執行。Linux、Node.js 22 的單元測試由 PR-1e 的 CI `unit` 確認；新 `test:unit` 指令本身不經 CI 執行 | **未查證** |
+
 ## 3. 結論摘要
 
 | 編號 | 結論 | 建議 |
@@ -315,3 +340,5 @@ v0.7：DQ-15 的未查證項目見 2.8 末段。
 | 0.7（選項 (g) 與 D-macOS） | 2026-11-18 | 2.8 (5) 補 PR #6 的紀錄（Firefox 在 AWS 上 13 分 4 秒、WebKit 在 MacCloud）；新增 (6) macOS 執行器（免費、標籤與規格、MacCloud、並行上限、Playwright 支援與 macOS 不需系統相依；`macos-14` 已不在表中）與 (7) 直接執行判斷與符號連結、`node --test` 無對應檔案時以 0 結束的實測；未查證項目補充 | 產品負責人 2026-11-18 15:20 指示實測 (g)；統籌 agent 的查證與 D-macOS 回報 |
 | 0.7（選項 (g′)＋(c)） | 2026-11-18 | 2.8 新增 (8)：PR #7 的實測（含設計 agent 讀日誌確認的快取大小與下載來源）、Playwright 在 macOS 的瀏覽器位置與下載來源、快取的寫入範圍（PR 不能寫入 main 範圍）、不可改寫、鍵的比對、`actions/cache` v6.1.0 的標籤與 commit、固定版本規則；未查證項目補充 | 產品負責人 2026-11-18 15:54、15:56 的指示；PR #7 量測紀錄 |
 | 0.7（簽核） | 2026-11-18 | 表頭記錄 v0.7 簽核；2.8 末段的未查證項目改為指定在 PR-1d 或探測 PR D 實測；查證內容未變更 | 產品負責人 2026-11-18 16:20（Asia/Taipei）的決定 |
+| 0.8 | 2026-12-03 | 新增 2.9：Windows 本機測試的實測（npm 的 shell 與引號、reporter 網址、換行與 `.gitattributes`、其他 script）（簽核見下一列） | spec.md v0.8 12.8 |
+| 0.8（簽核） | 2026-12-03 | 表頭記錄 v0.8 簽核；查證內容不變 | 產品負責人 2026-12-03 00:58（Asia/Taipei）於對話中回覆「DQ-16 採 (a)，簽核 v0.8」（統籌 agent 轉達） |

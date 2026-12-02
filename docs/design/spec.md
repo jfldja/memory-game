@@ -2,9 +2,9 @@
 
 | 項目 | 內容 |
 |---|---|
-| 版本 | 0.7.1（簽核後釐清：12.7.5 寫明 `tests/unit/` 為空的結束碼與檢查層次、`serve.mjs` 的失敗輸入、review-gate 保留不再使用的 `path` 匯入；不改決定）；0.7（新增 DQ-15：CI 外部相依的逾時與穩定性，12.7；選項 (g) WebKit 在 macOS、(g′)＋(c) 三種瀏覽器在 macOS 並快取（皆已實測，建議後者）；缺陷 D-macOS 的修正規格 12.7.5；12.1、第 14 節標示依 DQ-15 決定；v0.7 已簽核，DQ-15 採 (g′)＋(c)＋(a)＋(e)（2026-11-18 16:20（Asia/Taipei），產品負責人決定；(e) 含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04`））；0.6.3（設計缺陷修正：review-gate 的欄位與表格偵測取 PR-1b 版與 PR-1c 版的聯集；第 13、14 節對應；不改決定）；0.6.2（簽核後釐清：12.6 PR #2 試算的預期、12.2 第 9d 點與 12.2.1 第 4 項寫明實作的加嚴；不改決定）；0.6.1（DQ-14 採 (b) 寫入正文；PR #3 審查第 3、4(b) 點併入 PR-1c：12.2 第 9d、9e 點、12.2.1 第 4 項）；0.6（PR-1b 合併後：新增 DQ-14（review-gate 仍可被繞過的寫法）、12.6 與第 14 節的順序改為 PR-1c 後只開一次探測 PR B）；0.5.1（簽核後釐清：12.2 第 9c 點的適用範圍、12.2.1 結果檔交接與 `evaluateResults` 簽名、新增 DQ-13）；0.5（PR-1 審查 N-1～N-6 與實作、測試 agent 回報的修正；新增 PR-1b；含設計審查第 3 輪修訂） |
-| 日期 | 2026-11-18 |
-| 狀態 | v0.4 已簽核（2026-11-09 16:12）；v0.5 已簽核（2026-11-10 16:06，DQ-11、DQ-12 已決定）；v0.5.1 已確認（2026-11-10 16:47（Asia/Taipei））。DQ-13 已決定採 (b)（2026-11-10 16:47（Asia/Taipei））。v0.6 已簽核（2026-11-10 22:12（Asia/Taipei），DQ-14 採 (b)）；v0.6.1 依該次決定展開，不需另行簽核。**v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）），DQ-15 採 (g′)＋(c)＋(a)＋(e)。** 簽核紀錄見 docs/design/README.md |
+| 版本 | 0.8（新增 12.8「Windows 本機測試」與 PR-1e（PR-2 之前）、DQ-16；v0.8 已簽核（2026-12-03 00:58（Asia/Taipei）），DQ-16 採 (a)）；0.7.1（簽核後釐清：12.7.5 寫明 `tests/unit/` 為空的結束碼與檢查層次、`serve.mjs` 的失敗輸入、review-gate 保留不再使用的 `path` 匯入；不改決定）；0.7（新增 DQ-15：CI 外部相依的逾時與穩定性，12.7；選項 (g) WebKit 在 macOS、(g′)＋(c) 三種瀏覽器在 macOS 並快取（皆已實測，建議後者）；缺陷 D-macOS 的修正規格 12.7.5；12.1、第 14 節標示依 DQ-15 決定；v0.7 已簽核，DQ-15 採 (g′)＋(c)＋(a)＋(e)（2026-11-18 16:20（Asia/Taipei），產品負責人決定；(e) 含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04`））；0.6.3（設計缺陷修正：review-gate 的欄位與表格偵測取 PR-1b 版與 PR-1c 版的聯集；第 13、14 節對應；不改決定）；0.6.2（簽核後釐清：12.6 PR #2 試算的預期、12.2 第 9d 點與 12.2.1 第 4 項寫明實作的加嚴；不改決定）；0.6.1（DQ-14 採 (b) 寫入正文；PR #3 審查第 3、4(b) 點併入 PR-1c：12.2 第 9d、9e 點、12.2.1 第 4 項）；0.6（PR-1b 合併後：新增 DQ-14（review-gate 仍可被繞過的寫法）、12.6 與第 14 節的順序改為 PR-1c 後只開一次探測 PR B）；0.5.1（簽核後釐清：12.2 第 9c 點的適用範圍、12.2.1 結果檔交接與 `evaluateResults` 簽名、新增 DQ-13）；0.5（PR-1 審查 N-1～N-6 與實作、測試 agent 回報的修正；新增 PR-1b；含設計審查第 3 輪修訂） |
+| 日期 | 2026-12-03 |
+| 狀態 | v0.4 已簽核（2026-11-09 16:12）；v0.5 已簽核（2026-11-10 16:06，DQ-11、DQ-12 已決定）；v0.5.1 已確認（2026-11-10 16:47（Asia/Taipei））。DQ-13 已決定採 (b)（2026-11-10 16:47（Asia/Taipei））。v0.6 已簽核（2026-11-10 22:12（Asia/Taipei），DQ-14 採 (b)）；v0.6.1 依該次決定展開，不需另行簽核。**v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）），DQ-15 採 (g′)＋(c)＋(a)＋(e)。** **v0.8 已簽核（2026-12-03 00:58（Asia/Taipei）），DQ-16 採 (a)。** 簽核紀錄見 docs/design/README.md |
 | 撰寫 | 設計 agent |
 | 依據 | docs/requirements.md v1.1（已簽核；v1.1 依 DQ-3 修訂 RS-4）；docs/workflow.md v0.2；產品負責人 2026-11-09 16:02 對 DQ-1～DQ-10 的決定；PR #1 審查紀錄（2026-11-09 08:41，N-1～N-6）與實作、測試 agent 的回報；PR #3 審查紀錄（2026-11-10 09:17Z）「發現的問題」第 1、2 點；產品負責人 2026-11-10 21:37 同意統籌 agent 的建議（DQ-14、順序調整）；產品負責人 2026-11-10 22:12（Asia/Taipei） 的決定（DQ-14 採 (b)；第 3、4(b) 點放進 PR-1c；簽核 v0.6）；統籌 agent 2026-11-18 對探測 PR B（PR #5）`e2e (webkit)` 卡住的調查（DQ-15） |
 | 相關文件 | verification.md（Q4、Q6 查證）、module-test-standards.md（模組測試標準與需求追溯）、acceptance-test-plan.md（驗收測試骨架計畫）、review-process.md（審查紀錄格式與審查清單）、card-attributes.json、card-preview.html |
@@ -13,7 +13,7 @@
 
 編號慣例：轉移以 `T-`、不變式以 `I-`、待決問題以 `DQ-`、假設以 `DA-`、審查清單以 `R-` 開頭，供 PR 與審查紀錄引用。需求編號（GP-1、AC-GP-1 等）沿用需求文件。
 
-第 16 節的 DQ-1～DQ-12 已全部關閉（DQ-1～DQ-10：2026-11-09 16:02；DQ-11、DQ-12：2026-11-10 16:06）；DQ-13 為 v0.5.1 新增，2026-11-10 16:47 決定採 (b)，規則寫在 review-process.md 第 4 節「偵測形式」。DQ-14 為 v0.6 新增，2026-11-10 22:12（Asia/Taipei） 決定採 (b)，規則寫在 review-process.md 4.1。各章節引用「DQ-n」之處，是指向該問題的決定紀錄，內容已是決定後的設計；之後若再發現需求空白，仍依同一規則新增待決問題，標示「依 DQ-n 決定」，決定前不得實作任何一個選項。
+第 16 節的 DQ-1～DQ-12 已全部關閉（DQ-1～DQ-10：2026-11-09 16:02；DQ-11、DQ-12：2026-11-10 16:06）；DQ-13 為 v0.5.1 新增，2026-11-10 16:47 決定採 (b)，規則寫在 review-process.md 第 4 節「偵測形式」。DQ-14 為 v0.6 新增，2026-11-10 22:12（Asia/Taipei） 決定採 (b)，規則寫在 review-process.md 4.1。DQ-15 為 v0.7 新增，已關閉（12.7）。DQ-16 為 v0.8 新增，2026-12-03 00:58（Asia/Taipei）決定採 (a)，規則寫在 12.8.2 與 12.8.4。各章節引用「DQ-n」之處，是指向該問題的決定紀錄，內容已是決定後的設計；之後若再發現需求空白，仍依同一規則新增待決問題，標示「依 DQ-n 決定」，決定前不得實作任何一個選項。
 
 ---
 
@@ -92,6 +92,7 @@
 │  └─ pull_request_template.md   （已存在）
 ├─ docs/  requirements.md workflow.md design/ test-reports/ uat/
 ├─ .claude/skills/  agent-dev-workflow/ requirements-spec/ software-design-phase/
+├─ .gitattributes                文字檔一律以 LF 取出（12.8.2；PR-1e 新增）
 ├─ playwright.config.mjs
 ├─ package.json                  只有 devDependencies：@playwright/test
 └─ README.md                     EQ-10（Should）
@@ -975,6 +976,82 @@ if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToP
 
 **R-14：** 修正只讓更多情況執行檢查，不降低檢查；審查者確認 6 支的進入點都是上方那一行、沒有 try/catch、沒有其他變更（review-gate 與 check-pr-body 另見上方 (xiii)）。
 
+### 12.8 Windows 本機測試（v0.8 新增；PR-1e；DQ-16 已決定）
+
+產品負責人 2026-12-03 00:14（Asia/Taipei）決定留在 Windows 本機開發，2026-12-03 00:19（Asia/Taipei）決定在 PR-2 之前先修正本機測試問題（原文「先修」；皆由統籌 agent 轉達）。本節只處理「同一組測試在 Windows 能真的執行並得到與 CI 相同的結果」，不改產品行為、不改 CI。實測見 verification.md 2.9。
+
+#### 12.8.1 問題與原因
+
+| 編號 | 問題 | 原因（皆已在 Windows 11、Node.js 24.21.0 實測） |
+|---|---|---|
+| W-a | `npm run test:unit` 執行 0 個測試並以 0 結束 | npm 在 Windows 以 `cmd.exe` 執行 script；`cmd.exe` 不把單引號當引號，`node` 收到含單引號的字串，glob 沒有對應任何檔案，而 `node --test` 在 0 個檔案時以 0 結束（12.7.5 同類風險第 1 點）。ci.yml 不經這個 script，CI 沒有受影響 |
+| W-b | `tests/unit/acceptance-reporter.test.mjs` 的「實際以 node --test 執行（本機格式核對）…」失敗（`ERR_UNSUPPORTED_ESM_URL_SCHEME`） | `--test-reporter` 的值以 `import()` 的規則解析；Windows 的絕對路徑 `D:\…` 被當成協定為 `d:` 的網址。ci.yml 與 AC-EQ-4 測試用相對路徑 `./scripts/…`，不受影響 |
+| W-c | 以 Git for Windows 的系統設定 `core.autocrlf=true` 取出時，文字檔為 CRLF，另有 26 個單元測試失敗 | 版本庫沒有 `.gitattributes`，換行由每台電腦的 git 設定決定；測試以 LF 逐字比對原始檔 |
+
+#### 12.8.2 修正規則（PR-1e 的全部變更）
+
+1. **`package.json`：** `test:unit` 改為下列內容（JSON 原文，其餘 script 與欄位不變）：
+
+   ```json
+   "test:unit": "node --test \"tests/unit/**/*.test.mjs\" \"tests/acceptance/unit/**/*.test.mjs\"",
+   ```
+
+   雙引號在 `cmd.exe` 與 POSIX shell 都會被去除，且都不展開 glob（兩個 glob 沒有會在雙引號中展開的字元）。其他 script（`build`、`serve`、`serve:src`、`check:ids`、`test:e2e`、`test:e2e:realtime`）沒有引號、glob 或 POSIX 專用語法（`&&` 在 `cmd.exe` 有相同意義），**不需修改**。**ci.yml 的單引號不改**：它的 `run:` 在 Linux、macOS 的 shell 執行，且 `unit` 第一步由 `tests/unit/workflows.test.mjs` 逐字固定。
+2. **`tests/unit/acceptance-reporter.test.mjs`：** `REPORTER` 改為 `new URL('../../scripts/acceptance-reporter.mjs', import.meta.url).href`（`file://` 網址），並移除因此不再使用的 `fileURLToPath` 匯入。斷言不變。`scripts/acceptance-reporter.mjs` 不變。
+3. **新增 `.gitattributes`**（根目錄，LF），規則恰為兩行，可另加 `#` 開頭的註解行：
+
+   ```
+   * text=auto eol=lf
+   *.png binary
+   ```
+
+   - `text=auto`：git 判斷為文字的檔案以 LF 存入；`eol=lf`：取出時也是 LF，不受各電腦的 `core.autocrlf` 影響。
+   - 二進位檔：版本庫目前只有 3 個 PNG，`text=auto` 本來就判斷為二進位；明寫 `binary` 是避免誤判。之後新增其他二進位格式時，在同一 PR 加一行。
+   - **不需要重新正規化既有檔案：** main 99b0d65 的 81 個檔案在索引中是 78 個 LF、3 個二進位，沒有 CRLF 或混合；加入後執行 `git add --renormalize .` 只有 `.gitattributes` 本身是變更。實作 agent 在 PR-1e 重做這個檢查；若出現其他檔案，停下回報。
+   - **既有的 CRLF 工作目錄不會自動變成 LF**（`git pull` 只改寫有變更的檔案，`git status` 仍顯示乾淨，`git checkout -- .` 也不改寫）。處理方式：重新 clone；或在**沒有未提交變更**時執行 `git rm -r -q --cached .` 再 `git reset --hard`（會丟棄已追蹤檔案的未提交變更）。目前這個 clone 已是 LF（本機設 `core.autocrlf=false`），不需處理；該設定之後可留可刪。
+4. **模組單元測試（實作 agent；`tests/unit/workflows.test.mjs` 新增 2 個，名稱不含驗收編號）：** 見 module-test-standards.md M13「v0.8 補充」。它們在 CI 執行，讓 W-a、W-c 的修正不會被之後的變更改回去。
+
+**環境需求（不屬版本庫變更）：** 單元測試會建立符號連結（12.7.5），Windows 上須開啟開發人員模式或以有該權限的帳號執行。權限不足時測試失敗，不會靜默通過；不得為此加入略過。
+
+#### 12.8.3 對 CI 與檢查的影響
+
+| 對象 | 影響 |
+|---|---|
+| ci.yml、必要檢查名稱、分支保護 | 不變。CI 執行的指令、測試檔集合不變；`unit` 多 2 個測試 |
+| CI 取出的內容 | 索引內容已全為 LF，Linux、macOS 取出的內容不變；`package-lock.json` 不變，瀏覽器快取的鍵（12.7.4）不變 |
+| `acceptance-ids`（編號檢查） | 掃描範圍、規則、必要編號不變；不修改 `tests/acceptance/`、`tests/support/` |
+| review-gate、`pr-body` | 不修改 `review-gate.mjs`、`review-gate.yml` 與它匯入的模組，PR-1e 依一般流程把關，**不需** `--dry-run` 試算、人工確認清單或步驟 8b |
+| R-14 | **適用**：`package.json` 的測試指令在清單中，審查紀錄不得填「不適用」。v0.8 另把 `.gitattributes` 加入 R-14：其屬性會改變 CI 取出的檔案內容（例：`working-tree-encoding`、`ident`、`filter`）或讓差異在審查時不顯示（例：`-diff`、`linguist-generated`）。這是加嚴 |
+| 部署 | 合併後照常部署；`src/` 不變，只有版本號短碼改變 |
+
+#### 12.8.4 「0 個測試以 0 結束」的防護（DQ-16 採 (a)）
+
+CI 已有防護（12.7.5 同類風險第 1 點：`acceptance-ids` 在 `tests/unit/` 為空時失敗、`unit` job 的 glob 逐字固定；驗收層由 12.2.1 比對執行結果）。缺口只在本機的 `npm run test:unit`，它不是合併的把關。
+
+**決定（產品負責人，2026-12-03 00:58（Asia/Taipei））：採 (a)。** 規則：(1) `package.json` 的 `test:unit` 恰為 12.8.2 第 1 點的內容，直接執行 `node --test`；(2) 由 12.8.2 第 4 點的單元測試在 CI 逐字固定 `test:unit`，並要求所有 script 的值不含單引號；(3) 不新增包裝腳本，不在執行時檢查測試數；(4) 在本機執行 `test:unit` 後的回報寫出測試總數，不只寫結束碼。殘餘：由其他原因造成的 0 個測試，在本機仍以 0 結束，CI 不受影響。
+
+決定時的選項（紀錄）：
+
+| 選項 | 內容 | 成本與殘餘 |
+|---|---|---|
+| **(a) 採用** | 只做 12.8.2 第 4 點：在 CI 以單元測試逐字固定 `test:unit`，並要求所有 script 不含單引號 | 約 10 行測試。已知的原因不會再發生；由其他原因造成的 0 個測試在本機仍以 0 結束，靠回報時寫出測試數發現，CI 不受影響 |
+| (b) 不採用 | (a) 再加一支包裝腳本，不經 shell 啟動 `node --test`，並在測試數為 0 時以非 0 結束 | 新增一支腳本（估 30～50 行）、進入點判斷與符號連結測試、R-14 清單；本機任何原因的 0 個測試都會失敗。對單人專案的本機指令偏重 |
+
+#### 12.8.5 不做的事與殘餘風險
+
+- **不新增 Windows 的 CI job。** 需求沒有要求（EQ-3、NFR-1 由現行 CI 滿足），Windows 只是開發環境。殘餘：只在 Windows 才會失敗的寫法（例：把 W-b 改回）CI 看不到，由在 Windows 工作的 agent 在開 PR 前執行 `npm run test:unit` 發現。
+- **不改** PR-2 以後的切分（含 PR-6 的 `README.md`）。
+- **未實測：** Windows 上的 Node.js 22（CI 的版本；本機為 24.21.0）；Linux、macOS 上的新 `test:unit`（只以 Git 的 `bash.exe` 作為 npm 的 script-shell 實測）與 `file://` 的 `--test-reporter`（由 PR-1e 的 CI `unit` 在 Linux、Node.js 22 確認後者）；Windows 上的 `test:e2e:realtime`（NFR-6 目前為骨架）。
+
+#### 12.8.6 PR-1e 合併前確認
+
+1. CI 必要檢查全部通過，`review-record` 為 success（一般流程）。
+2. 實作 agent 在 Windows 執行並把輸出重點寫在 PR 說明：`npm run test:unit`（0 個失敗；測試數為 main 的 530 個加本 PR 新增的 2 個，略過 5 個）、`npm run check:ids`；提交後執行 `git add --renormalize .`，`git status --short` 沒有輸出。
+3. 實作 agent 在**版本庫以外的暫存目錄**以 `git clone -c core.autocrlf=true` 取出 PR-1e 的 head，確認 `git ls-files --eol` 沒有 `w/crlf`，且 `npm run test:unit` 0 個失敗。
+4. 變異檢查（module-test-standards.md M13「v0.8 補充」），結果寫在 PR 說明，審查 agent 至少重做一個。
+
+產品負責人已簽核 v0.8、決定 DQ-16；除合併外，沒有額外的人工步驟。
+
 ---
 
 ## 13. 審查紀錄與審查檢查（EQ-5、EQ-11）
@@ -1015,6 +1092,8 @@ if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToP
 
 **PR-1d（v0.7 新增；DQ-15 採 (g′)＋(c)＋(a)＋(e)）：** 位於探測 PR B 之後、PR-2 之前；branch `pr-1d/ci-macos-cache`，自 `origin/design/dq-15-ci-timeout` 上記錄 v0.7 簽核的 commit 建立，設計文件隨本 PR 合併。修改 `.github/workflows/ci.yml`（e2e 三種瀏覽器在 `macos-15` 並快取瀏覽器、逾時、`unit`、`acceptance-ids` 固定 `ubuntu-26.04`）並修正缺陷 D-macOS（6 支腳本的進入點判斷、`check-acceptance-ids` 的模組單元測試檔為 0 即失敗，12.7.5）。PR-1d 修改 `review-gate.mjs` 與 `check-pr-body.mjs`，由 main 上的 PR-1c 版判定，合併前完成 12.7.4 的確認；合併後確認 main 範圍的快取已建立，並以探測 PR D 做步驟 8b（同時確認新 PR 從 main 的快取命中），再開始 PR-2。規則見 12.7.4、12.7.5。
 
+**PR-1e（v0.8 新增；已簽核，DQ-16 採 (a)）：** 位於 PR-1d 與探測 PR D（PR #9，已關閉）之後、**PR-2 之前**；branch `pr-1e/windows-local-tests`，自 main 99b0d65 建立，v0.8 設計文件與設計 skill 1.13 隨本 PR 合併。順序：v0.8 簽核與 DQ-16 決定（已完成）→ 實作 → CI 與審查 → 合併 → PR-2。內容只有 12.8.2 的四項（`package.json` 的 `test:unit`、`tests/unit/acceptance-reporter.test.mjs` 的 `REPORTER`、`.gitattributes`、`tests/unit/workflows.test.mjs` 的 2 個測試）；支援 EQ-3 的單元測試在本機執行，不對應新的產品需求。沒有骨架轉實測，沒有 Given／When 所需畫面；已實測的驗收（AC-EQ-4、AC-EQ-9、NFR-7 首頁）須維持通過。規則、確認與殘餘風險見 12.8。PR-2 以後的內容不變。
+
 PR-1、PR-1b、PR-1c 的特別處理見 12.6 步驟 4、6b、8、8b、「EQ-2 啟動例外的處理」與「v0.6 的順序」（DQ-8、DQ-11、DQ-12、DQ-14）；PR-1d 見 12.7.4（DQ-15）。
 
 ---
@@ -1038,9 +1117,9 @@ PR-1、PR-1b、PR-1c 的特別處理見 12.6 步驟 4、6b、8、8b、「EQ-2 �
 
 ---
 
-## 16. 待決問題（DQ-1～DQ-15 已全部關閉）
+## 16. 待決問題（DQ-1～DQ-16 已全部關閉）
 
-**產品負責人於 2026-11-09 16:02 決定：DQ-1～DQ-10 全部採用下表「選項與建議」欄的建議。** DQ-11、DQ-12 為 v0.5 新增，產品負責人於 2026-11-10 16:06 決定（見表）。DQ-13 為 v0.5.1（簽核後釐清）新增，產品負責人於 2026-11-10 16:47 決定採 (b)。DQ-14 為 v0.6 新增，產品負責人於 2026-11-10 22:12（Asia/Taipei） 決定採 (b)，附帶問題一併處理。DQ-15 為 v0.7 新增，產品負責人於 2026-11-18 16:20（Asia/Taipei）決定採 (g′)＋(c)＋(a)＋(e)（完整內容在 12.7）。「決定與設計對應」欄列出決定寫入的章節；「阻擋」欄保留原本的阻擋範圍供追溯，已不再阻擋。DQ-3 需修改需求，統籌 agent 已把需求文件升為 v1.1（RS-4）。
+**產品負責人於 2026-11-09 16:02 決定：DQ-1～DQ-10 全部採用下表「選項與建議」欄的建議。** DQ-11、DQ-12 為 v0.5 新增，產品負責人於 2026-11-10 16:06 決定（見表）。DQ-13 為 v0.5.1（簽核後釐清）新增，產品負責人於 2026-11-10 16:47 決定採 (b)。DQ-14 為 v0.6 新增，產品負責人於 2026-11-10 22:12（Asia/Taipei） 決定採 (b)，附帶問題一併處理。DQ-15 為 v0.7 新增，產品負責人於 2026-11-18 16:20（Asia/Taipei）決定採 (g′)＋(c)＋(a)＋(e)（完整內容在 12.7）。DQ-16 為 v0.8 新增，產品負責人於 2026-12-03 00:58（Asia/Taipei）決定採 (a)（12.8.4）。「決定與設計對應」欄列出決定寫入的章節；「阻擋」欄保留原本的阻擋範圍供追溯，已不再阻擋。DQ-3 需修改需求，統籌 agent 已把需求文件升為 v1.1（RS-4）。
 
 | 編號 | 問題 | 發現情境 | 選項與建議 | 阻擋 | 狀態與決定 |
 |---|---|---|---|---|---|
@@ -1059,6 +1138,7 @@ PR-1、PR-1b、PR-1c 的特別處理見 12.6 步驟 4、6b、8、8b、「EQ-2 �
 | DQ-13 | 審查紀錄的偵測形式（review-process.md 第 4 節）是否進一步收緊，涵蓋目前仍被判為有效的「看似欄位或 R 列」的寫法 | v0.5.1：實作 agent 回報 v0.5 的偵測規則偵測不到合法的 `- 結果：` 行；設計 agent 修正為去除行首區塊標記後，以 PR-1b 的 `validateRecord` 實測 20 種寫法：引用、標題、有序清單、縮排中的第二個欄位與引用區塊中的表格都判為無效；NFKC 不轉換的項目符號（`•`、`・`、`–`）、工作清單、HTML 標籤與註解、反斜線跳脫、中文或括號編號、連結、以清單符號開頭的表格列、HTML 表格、條列中的「R-5：不通過」仍判為有效（review-gate 讀合法行的值）。這些在已簽核的 v0.5 字面規則下同樣不被偵測，所以不是 v0.5.1 新開的繞過，但收緊會改變審查紀錄的合法範圍並需修改 review-gate | (a) **維持 v0.5.1 規則**，殘餘風險寫在 review-process.md 第 4 節，由審查 agent 依格式撰寫、產品負責人抽查（AC-EQ-5）補足；不改程式。(b) **擴大偵測形式**：先移除 HTML 註解與標籤、反斜線跳脫、工作清單核取方塊，連結 `[文字](網址)` 只留文字，再去除行首**所有**非字母數字字元（Unicode 類別 L、N 以外）與編號（數字後接非字母數字字元、括號包住的數字）後比對標籤；表格列的偵測同樣先去除行首 `|` 以外的符號。條列中的「R-5：不通過」不在 (b) 的範圍（「發現的問題」本來就可以用條列描述某項的問題，判為無效會誤判合法紀錄），維持由審查與抽查處理。只增加無效的情況，第 2 節的合法格式不受影響。成本：`review-gate.mjs` 與單元測試小幅修改；依 12.6，修改 review-gate 需新版 `--dry-run` 試算並在下一個 PR 重做步驟 8b。(c) **(b)＋標記行以外不得有任何 HTML 標籤或註解**：最嚴；但說明欄引用程式碼（例：寫到 `<script>`）的合法紀錄也會無效，審查者需改寫後重留。**建議 (b)**：(a) 保留的是「讀者與 review-gate 讀到不同內容」的情況，正是白名單要消除的；(b) 成本低、沒有合法紀錄被誤判；(c) 的誤判會讓審查者反覆重留紀錄，而 HTML 註解不會被讀者看到，不構成讀者與檢查之間的不一致 | PR-1b 合併前決定（PR-1b 本身修改 review-gate，採 (b) 或 (c) 時在 PR-1b 一併實作，可共用同一次試算與步驟 8b；PR-1b 合併後才決定則需另一個修改 review-gate 的 PR，並再做一次試算與步驟 8b）。決定前不實作 (b)、(c) | 已關閉（2026-11-10 16:47（Asia/Taipei））：採 (b)。完整規則（F1～F8、T1、T2、20 種寫法的判定表、回歸檢查）寫在 review-process.md 第 4 節「偵測形式」；本列「選項與建議」欄只是決定前的摘要，以正文為準 |
 | DQ-14 | review-gate 的 PR-1b 版（DQ-13 (b)）仍有讀者與 review-gate 看到不同內容的寫法，是否收緊、採哪個做法？附帶問題：PR 說明「## 作者」段落中以半形冒號寫的「工作階段: x」不被採計為作者、`pr-body` 也不失敗（review-gate 的「審查者不等於作者」可因此被繞過），是否一併處理 | PR #3 審查紀錄（2026-11-10 09:17Z）「發現的問題」第 1 點（中）、第 2 點（低）：沒有前導直線的表格列、字元參照、以 U+3164 開頭的行被判為有效；PR-1 版同樣有效，所以 PR-1b 沒有放寬。設計 agent 以 cmark-gfm 實測並全面檢查同類問題，共 30 個案例（另含單欄表格、Default_Ignorable_Code_Point 與結合符號插在欄位名稱中、HTML 註解與處理指令、引號中含 `>` 的屬性、跨行標籤、簡體欄位名、把合法行或逐項表整段藏在註解中），見 review-process.md 4.1 | 選項的完整規則、誤判、成本與殘餘風險見 review-process.md 4.1。摘要：(a) **依 GFM 模擬渲染重寫偵測**（解碼字元參照、刪除可忽略字元、依 GFM 判定表格範圍）：誤判最低、成本高、模擬不完整處成為新繞過。(b) **正規化前先拒絕**字元參照、Default_Ignorable_Code_Point、結合符號、U+2800、第 1 行以外的 `<!`／`<?`、跨行標籤，標籤改用 CommonMark 文法、欄位名稱對應簡體字，並加兩條表格邊界規則（逐項表後必須是空行；全文只能有一個分隔列）：30 個案例全部無效、成本低；誤判為寫到字元參照（含程式碼中；PR #3 的實際紀錄因此無效）、emoji 變體選擇符、散文中的 `a<b`、HTML 註解、表後沒有空行。(c) **限定極小語法子集**：殘餘風險最低，但三則實際紀錄全部無效，審查者的寫法要改。(d) **以 GitHub 的 `body_html` 判定**：誤判低、成本中高，依賴 GitHub 未承諾的 HTML 格式。(e) **不修改**，列為殘餘風險：不需 PR-1c。**建議 (b)，附帶問題一併採用**（作者段落中看似「工作階段」的行都必須逐字合法） | PR-1c（決定前不開始實作）；PR-2 在 PR-1c 合併與探測 PR B 之後開始。期限：PR-1c 實作開始前 | 已關閉（2026-11-10 22:12（Asia/Taipei））：採 (b)，附帶問題一併處理；同時決定 PR #3 審查第 3、4(b) 點放進 PR-1c。完整規則寫在 review-process.md 4.1（v0.6.1）；寫入本文件 12.2 第 9d、9e 點、12.2.1 第 4 項、12.4 第 4 點、12.6、第 13、14 節，module-test-standards.md M12。本列「選項與建議」欄是決定前的摘要，以正文為準 |
 | DQ-15 | CI 的外部相依（`npx playwright install --with-deps` 的 apt 鏡像與瀏覽器下載）變慢時如何處理？ci.yml 沒有 `timeout-minutes`，job 最多 360 分鐘進行中，期間 PR 無法合併 | 2026-11-18 探測 PR B（PR #5）的 `e2e (webkit)` 兩次卡在 apt 下載（AWS 主機、EC2 鏡像）；PR #6 的 Firefox 也在 AWS 上下載 13 分鐘；產品負責人 15:54「不想讓美國那邊的網路速度影響到我的測試」、15:56 指示實測三種瀏覽器在 macOS 並快取（PR #7）。PR #6 發現缺陷 D-macOS（12.7.5） | 完整內容見 12.7.3～12.7.5。摘要：(a) 逾時與重跑程序；(b) 安裝自動重試；(c) 快取瀏覽器；(d) Playwright 官方容器；(e) 固定 `runs-on`；(f) 不修改；(g) 只有 WebKit 在 macOS（PR #6 實測）；**(g′)＋(c) 三種瀏覽器在 `macos-15` 並快取瀏覽器（PR #7 實測 9／9，e2e 不使用 Ubuntu 套件鏡像）**。對需求：卡住或逾時都不違反 EQ-2、EQ-3、NFR-1，不影響 EQ-12（12.7.2）；移到 macOS 不違反 NFR-1，NFR-3、NFR-5、NFR-6 在 PR-4 於 macOS 實測。建議 (g′)＋(c)＋(a)＋(e)（(g) 由 (g′) 取代），D-macOS 一併在 PR-1d 修正，合併後以探測 PR D 做步驟 8b 並確認新 PR 從 main 的快取命中 | PR-1d（決定前不開始實作）；PR-2 開啟前決定 | 已關閉（2026-11-18 16:20（Asia/Taipei））：採 (g′)＋(c)＋(a)＋(e)，(e) 含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04`；同時簽核 v0.7。規則寫在 12.7.4（決定與規則）、12.7.5、12.1、第 14 節 PR-1d，module-test-standards.md M11～M13。本列「選項與建議」欄是決定前的摘要，以正文為準 |
+| DQ-16 | 本機的 `npm run test:unit` 是否要在「執行 0 個測試」時主動失敗？ | 2026-12-03 統籌 agent 發現 Windows 上該指令執行 0 個測試卻以 0 結束（12.8.1 W-a） | 完整內容見 12.8.4。(a) 只在 CI 以單元測試逐字固定 `test:unit`、禁止 script 含單引號；(b) 另加包裝腳本，測試數為 0 時以非 0 結束。**建議 (a)**：CI 已有防護，缺口只在本機指令 | PR-1e 的實作 | 已關閉（2026-12-03 00:58（Asia/Taipei））：採 (a)。對應 12.8.2 第 1、4 點、12.8.4、module-test-standards.md M13「v0.8 補充」 |
 
 ---
 
@@ -1095,3 +1175,5 @@ PR-1、PR-1b、PR-1c 的特別處理見 12.6 步驟 4、6b、8、8b、「EQ-2 �
 | 0.7（選項 (g′)＋(c)） | 2026-11-18 | 同一版本內（仍待簽核）：12.7.1 補產品負責人的目標與 PR #7；12.7.3 新增 (g′)＋(c) 一列（已實測），(c) 一列補 macOS 的情況；12.7.4 改寫：建議 (g′)＋(c)＋(a)＋(e)、剩餘的外部依賴、macOS 的限制、對 NFR-1、NFR-3、NFR-5、NFR-6、UAT 的影響、快取的範圍、上限、淘汰與汙染風險、PR-1d 的範圍與合併前後確認、探測 PR D 另確認 main 快取命中；12.7.5、第 14、16 節對應 | 產品負責人 2026-11-18 15:54、15:56 的指示；PR #7 量測紀錄（comment 6972670675）；設計 agent 讀取 PR #7 日誌與官方文件 |
 | 0.7（簽核與 DQ-15 決定展開） | 2026-11-18 | 記錄 v0.7 簽核與 DQ-15 採 (g′)＋(c)＋(a)＋(e)：表頭、12.1（e2e 列與共同設定改為決定後的設定）、12.7 開頭說明與標題、12.7.4 改為「決定與規則」並寫明 PR-1d 的分支與起點、12.7.5、第 14 節 PR-1d 的說明與切分列、第 16 節標題、說明與 DQ-15 狀態；刪除「依 DQ-15 決定」「決定前維持現狀」「採建議時」等過渡句 | 產品負責人 2026-11-18 16:20（Asia/Taipei）於對話中回覆「DQ-15 採用 (g′) + (c) + (a) + (e)。簽核設計 v0.7」（統籌 agent 轉達）；software-design-phase 3.4.1 第 1a 點 |
 | 0.7.1（簽核後釐清） | 2026-11-18 | 12.7.5：`tests/unit/` 為空的檢查寫明結束碼 1、放在 CLI 外層 `main()`（`unitTestFilesIssue`）而不放進 `runCheck` 及理由、與 `unit` job glob 的對應；更正 `serve.mjs` 以不存在的目錄啟動不會失敗；寫明 review-gate 保留不再使用的 `path` 匯入以符合 (xiii)。不改產品負責人的決定、不放寬任何檢查，不需另行簽核 | 實作 agent 依 agent-dev-workflow 5.1 回報的 3 點（PR #8，branch `pr-1d/ci-macos-cache`，head 88589fd；統籌 agent 轉達） |
+| 0.8 | 2026-12-03 | 新增 12.8「Windows 本機測試」（三個問題的原因、四項修正、對 CI、R-14、review-gate、編號檢查的影響、DQ-16、殘餘風險、合併前確認）；第 14 節新增 PR-1e（PR-2 之前）；第 16 節新增 DQ-16；第 3 節加入 `.gitattributes`。不改產品行為、不放寬任何檢查、PR-2 以後不變（簽核見下一列） | 產品負責人 2026-12-03 決定留在 Windows 本機開發並在 PR-2 之前修正（統籌 agent 轉達）；統籌 agent 的實測；設計 agent 的查證（verification.md 2.9） |
+| 0.8（簽核與 DQ-16 決定展開） | 2026-12-03 | 記錄 v0.8 簽核與 DQ-16 採 (a)：表頭、開頭說明、12.8 標題、12.8.4（決定展開為規則，刪除採 (b) 時的過渡句）、12.8.6、第 14 節 PR-1e、第 16 節；補正「先修正」的決定時間為 00:19。已簽核的規則內容不變 | 產品負責人 2026-12-03 00:58（Asia/Taipei）於對話中回覆「DQ-16 採 (a)，簽核 v0.8」（統籌 agent 轉達）；software-design-phase 3.4.1 第 1a 點 |
