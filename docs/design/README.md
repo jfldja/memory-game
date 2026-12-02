@@ -2,13 +2,27 @@
 
 | 項目 | 內容 |
 |---|---|
-| 版本 | 0.7.1（簽核後釐清：PR-1d 實作 agent 回報的 3 點）；0.7（新增 DQ-15：CI 外部相依的逾時與穩定性，含已實測的選項 (g) 與 (g′)＋(c)，建議後者；缺陷 D-macOS 的修正規格；新增 PR-1d；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）），DQ-15 採 (g′)＋(c)＋(a)＋(e)）；0.6.3（設計缺陷修正：相容偵測，依 PR #4 審查紀錄）；0.6.2（簽核後釐清：實作 agent 回報的 6 點）；0.6.1（DQ-14 採 (b) 寫入正文；PR #3 審查第 3、4(b) 點併入 PR-1c）；0.6（PR-1b 合併後：新增 DQ-14、PR-1c 與探測 PR B 的順序）；0.5.1（v0.5 簽核後釐清：實作 agent 依 agent-dev-workflow 5.1 回報的 4 項設計問題）；0.5（PR-1 審查 N-1～N-6 與實作、測試 agent 回報的修正；新增 PR-1b；含設計審查第 3 輪修訂） |
-| 日期 | 2026-11-18 |
-| 狀態 | v0.5 已簽核（2026-11-10 16:06（Asia/Taipei），產品負責人，見第 5 節）；v0.5.1 已確認（2026-11-10 16:47（Asia/Taipei））；v0.4 已簽核（2026-11-09 16:12）。DQ-1～DQ-13 已關閉（DQ-13 於 2026-11-10 16:47 採 (b)，規則寫入 review-process.md 第 4 節「偵測形式」）。v0.6 已簽核（2026-11-10 22:12（Asia/Taipei））；DQ-14 採 (b)，DQ-1～DQ-14 已全部關閉；v0.6.1 依該次決定展開、v0.6.2 為簽核後釐清、v0.6.3 為設計缺陷修正，皆不需另行簽核（第 5 節）。**v0.7 已簽核（2026-11-18 16:20（Asia/Taipei））；DQ-15 採 (g′)＋(c)＋(a)＋(e)（(e) 含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04`）；DQ-1～DQ-15 已全部關閉**（第 3、5 節） |
+| 版本 | 0.8（新增 PR-1e：Windows 本機測試修正，PR-2 之前；新增 DQ-16；**待產品負責人簽核**）；0.7.1（簽核後釐清：PR-1d 實作 agent 回報的 3 點）；0.7（新增 DQ-15：CI 外部相依的逾時與穩定性，含已實測的選項 (g) 與 (g′)＋(c)，建議後者；缺陷 D-macOS 的修正規格；新增 PR-1d；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）），DQ-15 採 (g′)＋(c)＋(a)＋(e)）；0.6.3（設計缺陷修正：相容偵測，依 PR #4 審查紀錄）；0.6.2（簽核後釐清：實作 agent 回報的 6 點）；0.6.1（DQ-14 採 (b) 寫入正文；PR #3 審查第 3、4(b) 點併入 PR-1c）；0.6（PR-1b 合併後：新增 DQ-14、PR-1c 與探測 PR B 的順序）；0.5.1（v0.5 簽核後釐清：實作 agent 依 agent-dev-workflow 5.1 回報的 4 項設計問題）；0.5（PR-1 審查 N-1～N-6 與實作、測試 agent 回報的修正；新增 PR-1b；含設計審查第 3 輪修訂） |
+| 日期 | 2026-12-03 |
+| 狀態 | **v0.8 待簽核，DQ-16 待決定（第 2、3、5 節）。** v0.5 已簽核（2026-11-10 16:06（Asia/Taipei），產品負責人，見第 5 節）；v0.5.1 已確認（2026-11-10 16:47（Asia/Taipei））；v0.4 已簽核（2026-11-09 16:12）。DQ-1～DQ-13 已關閉（DQ-13 於 2026-11-10 16:47 採 (b)，規則寫入 review-process.md 第 4 節「偵測形式」）。v0.6 已簽核（2026-11-10 22:12（Asia/Taipei））；DQ-14 採 (b)，DQ-1～DQ-14 已全部關閉；v0.6.1 依該次決定展開、v0.6.2 為簽核後釐清、v0.6.3 為設計缺陷修正，皆不需另行簽核（第 5 節）。**v0.7 已簽核（2026-11-18 16:20（Asia/Taipei））；DQ-15 採 (g′)＋(c)＋(a)＋(e)（(e) 含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04`）；DQ-1～DQ-15 已全部關閉**（第 3、5 節） |
 | 依據 | docs/requirements.md v1.1（已簽核）；docs/workflow.md v0.2；docs/design/design-review.md（設計審查紀錄）；產品負責人 2026-11-09 16:02 對 DQ-1～DQ-10 的決定；PR #1 審查紀錄（N-1～N-6）與實作、測試 agent 的回報；PR #3 審查紀錄（2026-11-10 09:17Z）；產品負責人 2026-11-10 21:37 同意統籌 agent 的建議；產品負責人 2026-11-10 22:12（Asia/Taipei） 的決定；統籌 agent 2026-11-18 對探測 PR B（PR #5）`e2e (webkit)` 卡住的調查與日誌；產品負責人 2026-11-18 15:20、15:54、15:56 的指示與 PR #6、PR #7 的量測；產品負責人 2026-11-18 16:20（Asia/Taipei） 的決定 |
 | 撰寫 | 設計 agent（agent-dev-workflow 第 3 節「設計 agent」） |
 
 ## 0. 上工檢查與已載入 skill（workflow.md 第 4.4 節）
+
+**v0.8（設計 agent，工作階段 designer-pr1e-20261203，branch `pr-1e/windows-local-tests`，基於 main 99b0d65）：**
+
+- [x] 角色：設計 agent。只修訂 docs/design/ 與設計 skill；不修改 `package.json`、`tests/`、`scripts/`、`.github/`、`src/`、需求文件、workflow.md 與產品負責人維護的 skill，不代替產品負責人簽核或決定 DQ-16。
+- [x] 階段：階段 3（M3）進行中；PR-1d 已合併、PR-2 之前。依 agent-dev-workflow 5.1 回到設計階段；離開條件為產品負責人簽核 v0.8 並決定 DQ-16。
+- [x] 輸入：需求文件 v1.1（已簽核）；workflow.md v0.3.1；設計文件 v0.7.1；統籌 agent 轉達的產品負責人 2026-12-03 決定與實測。
+- [x] 已讀：CLAUDE.md、workflow.md、需求文件（第 1～4、6～9 節、EQ 與 RC 的驗收、第 10.3～14 節；第 5 節術語表後段與 AC-GP～AC-RS 未重讀，本次不涉及）、本文件第 0～3 節與第 4 節末輪、spec.md 第 3、11、14、16 節與 12.1、12.2、12.2.1（前段）、12.6、12.7.5、module-test-standards.md M12、M13、review-process.md 第 3 節、verification.md 第 3 節、`tests/unit/` 的 acceptance-reporter、entry-point、workflows 測試、ci.yml、package.json。
+- [x] 已載入 skill：agent-dev-workflow、software-design-phase、requirements-spec。
+
+| skill | 載入時版本 | 本次修訂後 |
+|---|---|---|
+| agent-dev-workflow | 1.2 | 1.2（未修改；產品負責人維護） |
+| requirements-spec | 1.1 | 1.1（未修改；產品負責人維護） |
+| software-design-phase | 1.12 | 1.13（本次修訂，見其變更紀錄） |
 
 **v0.7 第 4 個 commit（簽核與 DQ-15 決定展開；同一工作階段，基於 9703cda）：** 上工檢查同下方；輸入另加統籌 agent 轉達的產品負責人 2026-11-18 16:20（Asia/Taipei）回覆「DQ-15 採用 (g′) + (c) + (a) + (e)。簽核設計 v0.7」（(e) 全部採用，含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04`）。skill 版本同下表（software-design-phase 1.12，本次未修改）。
 
@@ -80,11 +94,11 @@ v0.4 的上工檢查紀錄見 git 歷史（commit dfca62f 的本節）。
 
 | 檔案 | 版本 | 內容 |
 |---|---|---|
-| verification.md | 0.7 | Q4（開發工具授權）、Q6（GitHub Actions／Pages、分支保護、EQ-11 可行性、部署延遲）查證紀錄，附官方網址 |
-| spec.md | 0.7.1 | 軟體規格書：架構、檔案結構、模組介面、狀態機、計時、時鐘抽象、隨機排列、紀錄儲存、畫面與版面計算、版本號、CI／CD、PR 切分、Should 需求建議、待決問題、假設 |
-| module-test-standards.md | 0.7.1 | 各模組測試標準、單元測試與驗收測試分界、Must 需求追溯（以腳本核對） |
+| verification.md | 0.8 | Q4（開發工具授權）、Q6（GitHub Actions／Pages、分支保護、EQ-11 可行性、部署延遲）查證紀錄，附官方網址 |
+| spec.md | 0.8 | 軟體規格書：架構、檔案結構、模組介面、狀態機、計時、時鐘抽象、隨機排列、紀錄儲存、畫面與版面計算、版本號、CI／CD、PR 切分、Should 需求建議、待決問題、假設 |
+| module-test-standards.md | 0.8 | 各模組測試標準、單元測試與驗收測試分界、Must 需求追溯（以腳本核對） |
 | acceptance-test-plan.md | 0.6.1 | 驗收測試骨架計畫（55 個必要編號＋6 個已啟用的補充驗收、層次、轉實測的 PR、撰寫注意事項） |
-| review-process.md | 0.6.3 | 審查紀錄格式、審查清單 R-1～R-15、審查檢查判定規則與工作流程安全設定 |
+| review-process.md | 0.8 | 審查紀錄格式、審查清單 R-1～R-15、審查檢查判定規則與工作流程安全設定 |
 | supplementary-acceptance.json | 0.4 | Should 需求的設計補充驗收編號（DQ-10 決定全部啟用，`enforced: true`，隨 PR-1 生效） |
 | cards.md | 0.4 | 牌面屬性表、繪製與轉換規則、第 3 關可分辨性的依據 |
 | card-attributes.json | schemaVersion 1（內容 v0.2：細節鍵名改為方向文字） | 機器可讀牌面屬性表（AC-LV-2～4 讀取） |
@@ -92,11 +106,25 @@ v0.4 的上工檢查紀錄見 git 歷史（commit dfca62f 的本節）。
 | card-preview.png、card-preview-min-size.png、card-preview-360.png | v0.2 | 預覽頁截圖（本機 Chromium；最小尺寸模擬為 108×108） |
 | design-review.md | — | 設計審查紀錄（審查 agent 撰寫，設計 agent 不修改） |
 
-可重用設計 skill：`.claude/skills/software-design-phase/SKILL.md`（1.12）。
+可重用設計 skill：`.claude/skills/software-design-phase/SKILL.md`（1.13）。
 
-版本號說明：v0.4 起設計文件組的受影響文件統一為 0.4（verification.md、review-process.md、cards.md、supplementary-acceptance.json 由 0.2 直接升為 0.4）。v0.5 只升受影響的文件（本文件、spec.md、module-test-standards.md、acceptance-test-plan.md、review-process.md、verification.md）；cards.md、supplementary-acceptance.json 維持 0.4，card-attributes.json、card-preview.html 與截圖維持 v0.2。v0.5.1 只升本文件、spec.md、module-test-standards.md、acceptance-test-plan.md、review-process.md；verification.md 維持 0.5。v0.6 升本文件、spec.md、review-process.md、module-test-standards.md、verification.md；acceptance-test-plan.md 維持 0.5.1（必要編號與骨架不變）。v0.6.1 升 spec.md、review-process.md、module-test-standards.md、verification.md、acceptance-test-plan.md 與本文件。v0.7 升本文件、spec.md、verification.md、module-test-standards.md；v0.7.1 升本文件、spec.md、module-test-standards.md；review-process.md（0.6.3）、acceptance-test-plan.md（0.6.1）與其餘檔案不受影響。
+版本號說明：v0.4 起設計文件組的受影響文件統一為 0.4（verification.md、review-process.md、cards.md、supplementary-acceptance.json 由 0.2 直接升為 0.4）。v0.5 只升受影響的文件（本文件、spec.md、module-test-standards.md、acceptance-test-plan.md、review-process.md、verification.md）；cards.md、supplementary-acceptance.json 維持 0.4，card-attributes.json、card-preview.html 與截圖維持 v0.2。v0.5.1 只升本文件、spec.md、module-test-standards.md、acceptance-test-plan.md、review-process.md；verification.md 維持 0.5。v0.6 升本文件、spec.md、review-process.md、module-test-standards.md、verification.md；acceptance-test-plan.md 維持 0.5.1（必要編號與骨架不變）。v0.6.1 升 spec.md、review-process.md、module-test-standards.md、verification.md、acceptance-test-plan.md 與本文件。v0.7 升本文件、spec.md、verification.md、module-test-standards.md；v0.7.1 升本文件、spec.md、module-test-standards.md；review-process.md（0.6.3）、acceptance-test-plan.md（0.6.1）與其餘檔案不受影響。v0.8 升本文件、spec.md、verification.md、module-test-standards.md、review-process.md；acceptance-test-plan.md（0.6.1）與其餘檔案不受影響。
 
 ## 2. 需要產品負責人決定的事項
+
+**v0.8（PR-1e 開始實作前；待決定）：**
+
+1. **決定 DQ-16**（spec.md 12.8.4）：本機 `npm run test:unit` 執行 0 個測試時是否要主動失敗。建議 (a)：只在 CI 以單元測試固定指令，不另寫包裝腳本。
+2. **簽核 v0.8**（第 5 節「待簽核」一列），範圍含：PR-1e 排在 PR-2 之前；`.gitattributes` 規定文字檔一律 LF；R-14 加入 `.gitattributes`；不新增 Windows 的 CI job 與其殘餘風險（spec.md 12.8.5）。
+
+**v0.8 給實作、測試、審查 agent 的工作（PR-1e；簽核 v0.8 且 DQ-16 採 (a) 後開始；採 (b) 時先由設計 agent 補規則）：**
+
+| 對象 | 工作 | 依據 |
+|---|---|---|
+| 實作 agent | 在 branch `pr-1e/windows-local-tests`、記錄簽核的 commit 之後：(1) `package.json` 的 `test:unit`；(2) `tests/unit/acceptance-reporter.test.mjs` 的 `REPORTER` 與匯入；(3) 新增 `.gitattributes`，並確認 `git add --renormalize .` 沒有其他變更；(4) `tests/unit/workflows.test.mjs` 新增 2 個測試；(5) 合併前確認第 2～4 項，輸出寫入 PR 說明；(6) 依 agent-dev-workflow 7.3 判斷 implementation-phase 是否需補「script 的引號與跨作業系統」。不修改 ci.yml、`scripts/`、`tests/acceptance/`、`tests/support/`、`src/` | spec.md 12.8.2、12.8.6；module-test-standards.md M13「v0.8 補充」 |
+| 測試 agent | **不需提交 commit**（沒有骨架轉實測、沒有驗收測試變更）。設計 agent 已在 Windows 執行既有驗收測試，0 個失敗（無瀏覽器層 15 通過、5 略過；e2e 三引擎 9 通過、177 略過）。之後在 Windows 發現驗收測試的問題時依 5.1 回報，不在 PR-1e 修改 | verification.md 2.9 |
+| 審查 agent | R-14 **適用**（`package.json` 測試指令、`.gitattributes`）：確認 `test:unit` 的兩個 glob 與修改前相同、沒有加入過濾或略過參數；`.gitattributes` 恰為規定的兩行；變更檔案只有規定的範圍；必要檢查不變。R-15 填「不適用」並寫理由。至少重做一個 M13「v0.8 補充」的變異檢查 | spec.md 12.8.3、12.8.6；review-process.md R-14 |
+| 產品負責人 | 簽核、決定 DQ-16、合併 | 上方 |
 
 **v0.7 給實作、測試、審查 agent 與產品負責人的工作（PR-1d；依產品負責人 2026-11-18 16:20（Asia/Taipei） 的決定：DQ-15 採 (g′)＋(c)＋(a)＋(e)，簽核 v0.7）：**
 
@@ -165,7 +193,7 @@ v0.4 的上工檢查紀錄見 git 歷史（commit dfca62f 的本節）。
 4. 牌面草稿的美觀度與第 3 關難度（cards.md 第 4 節）。
 5. 假設 DA-1、DA-2、DA-3、DA-5（spec.md 第 17 節）。
 
-## 3. 待決問題（DQ-1～DQ-15 已全部關閉）
+## 3. 待決問題（DQ-1～DQ-15 已關閉；DQ-16 待決定）
 
 產品負責人於 **2026-11-09 16:02** 決定：DQ-1～DQ-10 全部採用建議。DQ-11、DQ-12 為 v0.5 新增。各項的選項、決定與寫入的章節見 spec.md 第 16 節。
 
@@ -186,6 +214,7 @@ v0.4 的上工檢查紀錄見 git 歷史（commit dfca62f 的本節）。
 | DQ-13 | 審查紀錄的偵測形式是否再收緊（v0.5.1 新增） | **採 (b)**（2026-11-10 16:47（Asia/Taipei），產品負責人決定）。原 選項：(a) 維持 v0.5.1、殘餘風險由審查與抽查補足；(b) 擴大偵測：移除 HTML、跳脫、核取方塊、連結語法後，去除行首所有非字母數字字元與編號；(c) (b)＋標記行以外不得有 HTML。建議 (b)。PR-1b 合併前決定 | spec.md 第 16 節；review-process.md 第 4 節「偵測形式」（F1～F8、T1、T2 與判定表，2026-11-10 寫入正文） | 已關閉 |
 | DQ-14 | PR-1b 版 review-gate 仍可被繞過的寫法是否收緊（v0.6 新增；附帶：作者段落的半形冒號） | **採 (b)，附帶問題一併處理**（2026-11-10 22:12（Asia/Taipei），產品負責人決定；同時決定 PR #3 審查第 3、4(b) 點放進 PR-1c）。原選項：(a) 依 GFM 模擬渲染重寫偵測；(b) 正規化前拒絕字元參照、可忽略字元、結合符號、註解與跨行標籤，加表格邊界規則（表後空行、只能有一個分隔列）；(c) 限定極小語法子集；(d) 以 GitHub 的 `body_html` 判定；(e) 不修改。建議 (b)＋附帶問題 | review-process.md 4.1（v0.6.1 正文）；spec.md 12.2 第 9d、9e 點、12.2.1 第 4 項、12.4、12.6、第 13、14、16 節；module-test-standards.md M12；acceptance-test-plan.md 第 4 節 | 已關閉 |
 | DQ-15 | CI 的外部相依變慢時如何處理（ci.yml 沒有逾時，job 最多 360 分鐘進行中、PR 無法合併；v0.7 新增） | **採 (g′)＋(c)＋(a)＋(e)**（2026-11-18 16:20（Asia/Taipei），產品負責人決定；(e) 含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04`）：三種瀏覽器的 e2e 在 `macos-15` 並快取 Playwright 瀏覽器、各 job 與安裝 step 加逾時並訂重跑程序。不採 (b)、(d)、(f)、(g)。D-macOS 一併在 PR-1d 修正 | spec.md 12.7.4（決定與規則）、12.7.5、12.1、第 14 節 PR-1d、第 16 節；verification.md 2.8；module-test-standards.md M11～M13 | 已關閉 |
+| DQ-16 | 本機的 `npm run test:unit` 是否要在執行 0 個測試時主動失敗（v0.8 新增） | **待決定。** (a) 只在 CI 以單元測試逐字固定 `test:unit`；(b) 另加包裝腳本。建議 (a) | spec.md 12.8.4、第 16 節 | **待決定** |
 
 ## 4. 修訂紀錄
 
@@ -474,6 +503,18 @@ v0.4 的上工檢查紀錄見 git 歷史（commit dfca62f 的本節）。
 
 **回歸檢查：** 不改產品行為、不放寬檢查（三點都是釐清或更正例子）；DQ-15 的決定不變；合併前確認 (xiii) 不受影響（review-gate 的差異仍只有兩行）。本機在本分支（head 88589fd＋本 commit）執行 `node scripts/check-acceptance-ids.mjs` 通過，`npm run test:unit` 530 個測試 525 通過、5 略過、0 失敗。
 
+### 第 14 輪（v0.7.1 → v0.8；對應統籌 agent 2026-12-03 在 Windows 本機的實測與產品負責人「PR-2 之前先修正」的決定）
+
+| 統籌 agent 的發現與推測 | 查證結論 | 處理 |
+|---|---|---|
+| 1. `npm run test:unit` 執行 0 個測試並以 0 結束；推測為 `cmd.exe` 不去除單引號 | **成立**（實測 `argv`） | 跳脫雙引號；單元測試固定；DQ-16 |
+| 2. reporter 測試失敗；推測改傳 `file://` 網址可解決 | **成立**（實測 530／525／0／5） | 改 `REPORTER`，只動測試檔 |
+| 3. CRLF 多出 26 個失敗；版本庫沒有 `.gitattributes` | **成立**（27 個失敗，扣除第 2 點為 26） | 新增 `.gitattributes`；既有檔案不需重新正規化，但既有 CRLF 工作目錄要手動重新取出 |
+
+**回歸檢查：** 不改產品行為、不放寬任何檢查；R-14 加嚴。需求追溯表、必要編號清單、`supplementary-acceptance.json`、acceptance-test-plan.md 不變。DQ-1～DQ-15 的決定不變。PR-2～PR-7 的切分列不變。
+
+**skill：** software-design-phase 1.12 → 1.13：(1) 「沒有執行檢查時以 0 結束」沒有提到套件 script 的引號在不同 shell 的差異，也沒有要求換行設定隨版本庫提交，屬通用缺漏；(2) 一併補上第 13 輪已判定、留待「下一次設計修訂」的兩點（設計舉的必然失敗輸入先實測；寫明規則放在純函式或 CLI 外層）。
+
 ## 5. 簽核紀錄（AC-EQ-6）
 
 | 日期 | 簽核者 | 簽核的版本 | 待決問題的決定 | 備註 |
@@ -487,6 +528,7 @@ v0.4 的上工檢查紀錄見 git 歷史（commit dfca62f 的本節）。
 | 2026-11-11 | （不需另行簽核） | 設計文件 v0.6.3（branch `pr-1c/review-gate-hardening`，記錄本列的 commit） | — | v0.6.3：依 PR #4 審查紀錄（comment 6790734907）修正設計缺陷，恢復 DQ-14 (b) 已決定的「只增加無效」性質，不改產品負責人的決定，不需另行簽核 |
 | 2026-11-18 16:20（Asia/Taipei） | 產品負責人 | 設計文件 v0.7（branch `design/dq-15-ci-timeout`，commit 9703cda）；需求文件 v1.1 | DQ-15 採 (g′)＋(c)＋(a)＋(e)，(e) 含 `unit`、`acceptance-ids` 固定 `ubuntu-26.04` | 產品負責人於對話中回覆「DQ-15 採用 (g′) + (c) + (a) + (e)。簽核設計 v0.7」，由設計 agent 代為記錄（統籌 agent 轉達）。v0.7 不改產品行為與既有檢查規則；新增 DQ-15、缺陷 D-macOS 的修正規格（只增加執行檢查的情況）、PR-1d 與設計 skill 1.12。決定展開寫在記錄本列的 commit；PR-1d 的實作 commit 須在該 commit 之後 |
 | 2026-11-18 | （不需另行簽核） | 設計文件 v0.7.1（branch `pr-1d/ci-macos-cache`，記錄本列的 commit） | — | v0.7.1：簽核後釐清，依 PR-1d 實作 agent 回報的 3 點寫明結束碼與檢查層次、更正 `serve` 的例子、寫明保留未使用的匯入；不改產品負責人 2026-11-18 16:20 的決定、不放寬任何檢查，不需另行簽核 |
+| （待簽核） | 產品負責人 | 設計文件 v0.8（branch `pr-1e/windows-local-tests`，新增本列的 commit）；需求文件 v1.1 | DQ-16 待決定 | v0.8 待簽核。PR-1e 的實作 commit 須在記錄簽核的 commit 之後 |
 
 簽核日期必須早於第一個實作 PR 的建立日期。
 
@@ -513,3 +555,4 @@ v0.4 的上工檢查紀錄見 git 歷史（commit dfca62f 的本節）。
 | 0.7（選項 (g′)＋(c)） | 2026-11-18 | 同一版本內（仍待簽核）：第 0 節補第 3 個 commit 的上工檢查；第 2 節建議改為 (g′)＋(c)＋(a)＋(e)；第 3 節 DQ-15 更新；第 11 輪修訂紀錄補 3 列；第 5 節 v0.7 列更新；設計 skill 升為 1.12 | 產品負責人 2026-11-18 15:54、15:56 的指示；PR #7 量測紀錄（comment 6972670675） |
 | 0.7（簽核） | 2026-11-18 | 記錄 v0.7 簽核與 DQ-15 採 (g′)＋(c)＋(a)＋(e)；表頭、第 0 節（第 4 個 commit）、第 2 節改為確定的工作清單、PR-1d 的分支與起點、合併前後確認；第 3 節 DQ-15 關閉；新增第 12 輪修訂紀錄；第 5 節 v0.7 列改為已簽核 | 產品負責人 2026-11-18 16:20（Asia/Taipei） 的決定（統籌 agent 轉達）；software-design-phase 3.4.1 第 1a 點 |
 | 0.7.1 | 2026-11-18 | 新增第 13 輪修訂紀錄（3 點的判定、是否需要實作 agent 修改、skill 判斷）；第 1 節更新版本；第 5 節新增 v0.7.1 列 | 實作 agent 依 agent-dev-workflow 5.1 回報的 3 點（PR #8，head 88589fd；統籌 agent 轉達） |
+| 0.8 | 2026-12-03 | 第 0 節新增 v0.8 上工檢查；第 1 節更新版本；第 2 節新增 v0.8 的決定事項與 PR-1e 工作清單；第 3 節新增 DQ-16（待決定）；新增第 14 輪修訂紀錄；第 5 節新增「待簽核」一列（既有列不變）；設計 skill 升為 1.13 | 產品負責人 2026-12-03 的決定與統籌 agent 的實測（統籌 agent 轉達） |

@@ -2,9 +2,9 @@
 
 | 項目 | 內容 |
 |---|---|
-| 版本 | 0.7.1（簽核後釐清：M12 的 `serve` 失敗輸入改為缺少目錄參數並加正向案例；`tests/unit/` 為空的檢查寫明結束碼與層次）；0.7（M11、M12 新增 D-macOS 的案例（經符號連結執行、6 支一致、模組單元測試檔為 0）；M13 寫入 ci.yml 逾時、`runs-on`、e2e 在 macOS 與瀏覽器快取的測試範圍；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）；DQ-15 採 (g′)＋(c)＋(a)＋(e)））；0.6.3（M12 補相容偵測的案例與差分測試）；0.6.2（M12 補 v0.6.2 釐清的邊界）；0.6.1（M12 寫入 DQ-14 (b) 與 12.2 第 9d、9e 點、12.2.1 第 4 項的測試範圍）；0.6（M12 標示 DQ-14 待決定的 review-gate 邊界；M13 的 AC-EQ-11 證據改在探測 PR B）；0.5.1（簽核後釐清：M12 邊界補偵測形式、結果檔交接、全域錯誤與只含骨架的檔案）；0.5（M12 的檢查腳本邊界依 spec.md v0.5 修訂；新增執行結果檢查） |
-| 日期 | 2026-11-18 |
-| 狀態 | v0.4 已簽核（2026-11-09 16:12）；v0.5 已簽核（2026-11-10 16:06）；v0.5.1 已確認（2026-11-10 16:47）（EQ-6）；v0.6 已簽核（2026-11-10 22:12（Asia/Taipei））；v0.6.1 依該次決定展開；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）；DQ-15 採 (g′)＋(c)＋(a)＋(e)） |
+| 版本 | 0.8（M13 新增 Windows 本機測試的案例；**待簽核**）；0.7.1（簽核後釐清：M12 的 `serve` 失敗輸入改為缺少目錄參數並加正向案例；`tests/unit/` 為空的檢查寫明結束碼與層次）；0.7（M11、M12 新增 D-macOS 的案例（經符號連結執行、6 支一致、模組單元測試檔為 0）；M13 寫入 ci.yml 逾時、`runs-on`、e2e 在 macOS 與瀏覽器快取的測試範圍；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）；DQ-15 採 (g′)＋(c)＋(a)＋(e)））；0.6.3（M12 補相容偵測的案例與差分測試）；0.6.2（M12 補 v0.6.2 釐清的邊界）；0.6.1（M12 寫入 DQ-14 (b) 與 12.2 第 9d、9e 點、12.2.1 第 4 項的測試範圍）；0.6（M12 標示 DQ-14 待決定的 review-gate 邊界；M13 的 AC-EQ-11 證據改在探測 PR B）；0.5.1（簽核後釐清：M12 邊界補偵測形式、結果檔交接、全域錯誤與只含骨架的檔案）；0.5（M12 的檢查腳本邊界依 spec.md v0.5 修訂；新增執行結果檢查） |
+| 日期 | 2026-12-03 |
+| 狀態 | **v0.8 待簽核**；v0.4 已簽核（2026-11-09 16:12）；v0.5 已簽核（2026-11-10 16:06）；v0.5.1 已確認（2026-11-10 16:47）（EQ-6）；v0.6 已簽核（2026-11-10 22:12（Asia/Taipei））；v0.6.1 依該次決定展開；v0.7 已簽核（2026-11-18 16:20（Asia/Taipei）；DQ-15 採 (g′)＋(c)＋(a)＋(e)） |
 | 依據 | docs/requirements.md v1.1；spec.md v0.5.1；review-process.md v0.5.1；agent-dev-workflow 第 3.1 節（測試分工）；PR #1 審查紀錄 N-1、N-2 |
 
 ---
@@ -157,6 +157,7 @@
 | 驗證 | 人工（AC-EQ-1、AC-EQ-2、AC-EQ-3、AC-EQ-11、AC-EQ-12），由產品負責人依 spec.md 12.6 步驟 8 執行；AC-EQ-11 與 AC-EQ-2 的合併被拒在 PR-1b 執行（v0.5；實際在探測 PR A 完成）。v0.6：AC-EQ-11 描述主分支版本的證據改在 PR-1c 合併後的探測 PR B（12.6 步驟 8b）；PR-1b 版不做步驟 8b |
 | v0.5 補充 | e2e job 的 `BUILD_SHA` 為 job 層級，建置與兩個 Playwright 步驟都取得同一個值；`unit` 與 `e2e` job 含執行結果檢查步驟；job 名稱不變（spec.md 12.1）。PR-1 已有的工作流程單元測試（`tests/unit/workflows.test.mjs`）依此補充 |
 | v0.7 補充（DQ-15 採 (g′)＋(c)＋(a)＋(e)；PR-1d） | `tests/unit/workflows.test.mjs` 補：ci.yml 每個 job 有 `timeout-minutes` 且值為 spec.md 12.7.4 的規定值（`unit`、`acceptance-ids` 10、`e2e` 30，install step 10）；ci.yml 任何 step 與 job 都沒有 `continue-on-error`；`runs-on` 為規定的值（`unit`、`acceptance-ids` 為 `ubuntu-26.04`，`e2e` 為 `macos-15`，matrix 仍為 `browser: [chromium, firefox, webkit]`）；ci.yml 中沒有 `--with-deps`；e2e 的快取 step 在 install step 之前，`uses` 為 `actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9`，`path` 恰為 `~/Library/Caches/ms-playwright`，`key` 含 `runner.os`、`runner.arch`、`matrix.browser` 與 `hashFiles('package-lock.json')`，沒有 `restore-keys`；沒有任何 step 以 `cache-hit` 為條件；`unit` job 第一步的指令與 glob 逐字固定（12.7.5 同類風險第 1 點）；job 名稱與必要檢查名稱不變。|
+| v0.8 補充（PR-1e；spec.md 12.8） | `tests/unit/workflows.test.mjs` 新增 2 個測試：(1) `package.json` 的 `scripts['test:unit']`（JSON 解析後）逐字等於 `node --test "tests/unit/**/*.test.mjs" "tests/acceptance/unit/**/*.test.mjs"`，且所有 script 的值都不含單引號；(2) `.gitattributes` 去除空行與 `#` 註解行後，依序恰為 `* text=auto eol=lf`、`*.png binary` 兩行（之後有理由新增屬性時在同一 PR 修改本測試，由 R-14 審查）。既有測試：`acceptance-reporter.test.mjs` 的實際執行案例改以 `file://` 網址傳 reporter，斷言不變。**變異檢查**（記入 PR 說明）：`test:unit` 改回單引號 → (1) 失敗（以 `node --test tests/unit/workflows.test.mjs` 執行，不經 npm）；刪除 `eol=lf` → (2) 失敗；`REPORTER` 改回 `fileURLToPath(…)` → 在 Windows 失敗（Linux、macOS 不會失敗，屬 12.8.5 的殘餘）。測試名稱不得含驗收編號 |
 
 ---
 
@@ -270,3 +271,4 @@
 | 0.7（選項 (g′)＋(c)） | 2026-11-18 | M13 的 v0.7 補充改為 (g′)＋(c)：e2e 在 `macos-15`、沒有 `--with-deps`、快取 step 的 action、路徑、鍵與不設 `restore-keys`、不以 `cache-hit` 跳過步驟 | spec.md v0.7 12.7.4；PR #7 |
 | 0.7（簽核與 DQ-15 決定展開） | 2026-11-18 | 表頭記錄 v0.7 簽核；M13 的 v0.7 補充改為確定的測試範圍（刪除「依 DQ-15 決定」「決定前不新增」與 (d) 的分支） | 產品負責人 2026-11-18 16:20（Asia/Taipei）的決定；software-design-phase 3.4.1 第 1a 點 |
 | 0.7.1（簽核後釐清） | 2026-11-18 | M12 v0.7 補充：`serve` 的失敗輸入改為缺少目錄參數並加經符號連結啟動的正向案例；`tests/unit/` 為空的檢查寫明結束碼 1、`unitTestFilesIssue` 的純函式案例與 `runCheck` 不受影響 | 實作 agent 依 agent-dev-workflow 5.1 回報（PR #8，head 88589fd） |
+| 0.8 | 2026-12-03 | M13 新增「v0.8 補充」（`test:unit` 逐字固定、script 不含單引號、`.gitattributes` 內容、變異檢查）。追溯表與 Must 集合不變。**待簽核** | spec.md v0.8 12.8 |
