@@ -8,6 +8,7 @@
 | 分類時間 | 2026-12-02 19:46（Asia/Taipei） |
 | 資料來源 | GitHub REST API（PR、commit、Actions 執行與嘗試、commit 狀態、評論、事件）；PR 與 Actions 日誌的本地備份；設計文件 docs/design/README.md 第 4 節修訂紀錄與 design-review.md；前一個統籌對話的工作紀錄（主對話與 26 份子 agent 紀錄，私人保存，不在版本庫）；研究者日誌 |
 | 更正方式 | 依 9.5：本檔以 PR 修改；更正時保留原內容，另加更正列並寫明理由與日期 |
+| 合併前的修訂 | 2026-12-02 19:56（Asia/Taipei）依 PR #11 第 1 輪審查（comment 7344535233，CHANGES_REQUESTED）修訂：D-PR6-1 發現關卡改為平台觀察；D-PR1-29、D-PR1-40 發現關卡改為無法判斷（與同類情況一致）；設計審查第 2 輪日期更正為 2026-11-04；D-PR1-48 處理方式改為部分處理；D-PR5-1 補原用語；第 5、7 節補註。合併前的修訂不屬 9.5 的更正 |
 
 ## 1. 方法與限制
 
@@ -134,18 +135,18 @@
 | D-PR1-26 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | P-12：設計 skill 第 8 節的本專案情境未標為範例 | 設計審查 | skill 與流程文件 | 否 | 打磨型 | 只影響可重用性的維護 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（第 1 輪，2026-11-04） P-12 | software-design-phase 1.1 |
 | D-PR1-27 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | 未列待決 3：EQ-12 沒有餘裕的外部風險未交產品負責人決定 | 設計審查 | 設計 | 否 | 修正型 | 後列為 DQ-9；下游可依現有文件繼續 | 否 | 是 | （未分級，列為「需要產品負責人決定的事項」） | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（第 1 輪，2026-11-04）「設計文件未列為待決」第 3 點 | 設計 v0.2（README 第 1 輪）；隨 PR #1 合併；DQ-9 |
 | D-PR1-28 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | 未列待決 4：DQ-4 整份作廢的連帶影響未寫出 | 設計審查 | 設計 | 否 | 修正型 | 產品負責人無法知情選擇；有合理讀法 | 否 | 否 | （未分級，列為「需要產品負責人決定的事項」） | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（第 1 輪，2026-11-04）「設計文件未列為待決」第 4 點 | 設計 v0.2（README 第 1 輪）；隨 PR #1 合併 |
-| D-PR1-29 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | spec.md 開頭的「D- 編號慣例」與實際不符 | 作者自我檢查 | 設計 | 否 | 打磨型 | 只影響可讀性 | 否 | 否 | — | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/README.md（第 4 節第 1 輪）「其他（審查未列）」 | 設計 v0.2（README 第 1 輪）；隨 PR #1 合併 |
-| D-PR1-30 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-1：spec.md 4.5 一句預先排除 DQ-7 的選項 (a) | 設計審查 | 設計 | 否 | 修正型 | 在決定前先選了選項；下游可依 DQ-7 繼續 | 否 | 否 | 修正型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-1 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-31 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-2：PR-4 沒寫保留版本號元素，已實測的 AC-EQ-9、NFR-7 首頁會在 PR-4 失敗 | 設計審查 | 設計 | 否 | 修正型 | 只讓 PR-4 被擋 | 否 | 否 | 修正型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-2 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-32 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-3：NFR-6 另設區間寬度上限，會造成量測無效的誤判 | 設計審查 | 設計 | 否 | 修正型 | 部分誤擋 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-3 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-33 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-4：spec.md 6.3 的勝利條件與 5.3 的 limitReached 不一致 | 設計審查 | 設計 | 否 | 修正型 | 文字矛盾，5.3 可作為合理讀法 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-4 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-34 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-5：DQ-7 選項 (b) 假設每局固定亂數個數 | 設計審查 | 設計 | 否 | 修正型 | 極少數情況下重算錯誤 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-5 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-35 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-6：6b 前若先留審查紀錄，AC-EQ-11 第一步無法驗證 | 設計審查 | 設計 | 否 | 修正型 | 驗收程序有漏洞，可補一句 | 否 | 是 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-6 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-36 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-7：設計分支若單獨合併，會多一個不受把關的合併 | 設計審查 | 設計 | 否 | 阻擋型 | (b) 讓一次合併不經檢查 | 否 | 是 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-7 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併；DQ-8 例外 (3) |
-| D-PR1-37 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-8：設計 skill 新段落含未標為範例的專案數值 | 設計審查 | skill 與流程文件 | 否 | 打磨型 | 只影響可重用性的維護 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-8 | software-design-phase 1.2 |
-| D-PR1-38 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-9：records.js 歸 PR-2，等於在 DQ-4 決定前先實作 | 設計審查 | 設計 | 否 | 修正型 | 下游可依 DQ-4 調整 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-9 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-39 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-10：DQ-10 發現情境把 NFR-4 誤寫為「設計階段補」 | 設計審查 | 設計 | 否 | 打磨型 | 只影響可讀性 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-09） N-10 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
-| D-PR1-40 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | 端對端配置輔助排在 PR-1，卻引用 PR-2 才有的模組 | 作者自我檢查 | 設計 | 否 | 修正型 | 照切分實作會失敗，但只影響 PR-1 的一部分 | 否 | 否 | — | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/README.md（第 4 節第 3 輪）「修訂中發現」 | 設計 v0.4；隨 PR #1 合併 |
+| D-PR1-29 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | spec.md 開頭的「D- 編號慣例」與實際不符 | 無法判斷：設計 agent 在後續修訂中發現本階段已交付（已送審或已簽核）的產出有誤；「作者自我檢查」限交付前，「設計審查」限獨立審查，表中沒有對應關卡 | 設計 | 否 | 打磨型 | 只影響可讀性 | 否 | 否 | — | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/README.md（第 4 節第 1 輪）「其他（審查未列）」 | 設計 v0.2（README 第 1 輪）；隨 PR #1 合併 |
+| D-PR1-30 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-1：spec.md 4.5 一句預先排除 DQ-7 的選項 (a) | 設計審查 | 設計 | 否 | 修正型 | 在決定前先選了選項；下游可依 DQ-7 繼續 | 否 | 否 | 修正型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-1 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-31 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-2：PR-4 沒寫保留版本號元素，已實測的 AC-EQ-9、NFR-7 首頁會在 PR-4 失敗 | 設計審查 | 設計 | 否 | 修正型 | 只讓 PR-4 被擋 | 否 | 否 | 修正型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-2 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-32 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-3：NFR-6 另設區間寬度上限，會造成量測無效的誤判 | 設計審查 | 設計 | 否 | 修正型 | 部分誤擋 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-3 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-33 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-4：spec.md 6.3 的勝利條件與 5.3 的 limitReached 不一致 | 設計審查 | 設計 | 否 | 修正型 | 文字矛盾，5.3 可作為合理讀法 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-4 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-34 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-5：DQ-7 選項 (b) 假設每局固定亂數個數 | 設計審查 | 設計 | 否 | 修正型 | 極少數情況下重算錯誤 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-5 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-35 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-6：6b 前若先留審查紀錄，AC-EQ-11 第一步無法驗證 | 設計審查 | 設計 | 否 | 修正型 | 驗收程序有漏洞，可補一句 | 否 | 是 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-6 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-36 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-7：設計分支若單獨合併，會多一個不受把關的合併 | 設計審查 | 設計 | 否 | 阻擋型 | (b) 讓一次合併不經檢查 | 否 | 是 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-7 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併；DQ-8 例外 (3) |
+| D-PR1-37 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-8：設計 skill 新段落含未標為範例的專案數值 | 設計審查 | skill 與流程文件 | 否 | 打磨型 | 只影響可重用性的維護 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-8 | software-design-phase 1.2 |
+| D-PR1-38 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-9：records.js 歸 PR-2，等於在 DQ-4 決定前先實作 | 設計審查 | 設計 | 否 | 修正型 | 下游可依 DQ-4 調整 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-9 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-39 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | N-10：DQ-10 發現情境把 NFR-4 誤寫為「設計階段補」 | 設計審查 | 設計 | 否 | 打磨型 | 只影響可讀性 | 否 | 否 | 打磨型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（回歸審查第 2 輪，2026-11-04） N-10 | 設計 v0.3（README 第 2 輪）；隨 PR #1 合併 |
+| D-PR1-40 | 設計階段（M2，PR #1 開啟前；設計文件隨 PR #1 合併） | 端對端配置輔助排在 PR-1，卻引用 PR-2 才有的模組 | 無法判斷：設計 agent 在後續修訂中發現本階段已交付（已送審或已簽核）的產出有誤；「作者自我檢查」限交付前，「設計審查」限獨立審查，表中沒有對應關卡 | 設計 | 否 | 修正型 | 照切分實作會失敗，但只影響 PR-1 的一部分 | 否 | 否 | — | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/README.md（第 4 節第 3 輪）「修訂中發現」 | 設計 v0.4；隨 PR #1 合併 |
 | D-PR1-41 | PR #1 | 略過偵測漏掉測試本體內的略過、條件略過、annotation、describe 變體；審查另補 test.fail() | 下游 agent 回報 | 設計 | 否 | 阻擋型 | (b) 這些寫法讓未通過的驗收顯示為通過 | 否 | 是 | （PR 說明「已知問題 1」；審查 N-2） | PR #1 說明「已知、留待後續 PR 的設計問題」第 1 點（https://github.com/jfldja/memory-game/pull/1）；審查補充見 https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | 設計 v0.5 12.2、12.2.1；PR #3 實作 |
 | D-PR1-42 | PR #1 | 編號檢查也掃描 tests/unit/，單元測試名稱含驗收編號會被算成驗收 | 下游 agent 回報 | 設計 | 否 | 阻擋型 | (b) 實作 agent 的單元測試可被計為驗收 | 否 | 是 | （PR 說明「已知問題 2」） | PR #1 說明「已知問題」第 2 點 | 設計 v0.5 12.2 第 3～5 點；PR #3 實作 |
 | D-PR1-43 | PR #1 | e2e 未傳 BUILD_SHA，CI 中沒有檢查受測建置顯示 PR head | 下游 agent 回報 | 設計 | 否 | 阻擋型 | (b) AC-EQ-9 的 CI 分支只檢查格式 | 否 | 是 | （PR 說明「已知問題 3」；審查 N-6「可接受」） | PR #1 說明「已知問題」第 3 點 | 設計 v0.5 第 11 節、12.1；PR #3 實作 |
@@ -153,7 +154,7 @@
 | D-PR1-45 | PR #1 | review-gate 同一 R 編號重複時後者覆寫前者；識別碼比對區分大小寫 | PR 審查 | 實作 | 否 | 阻擋型 | (b) 先寫「不通過」再重複一列「通過」的紀錄判為 success | 否 | 是 | N-1「嚴重度：低」 | https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | 設計 v0.5 白名單；PR #3 實作 |
 | D-PR1-46 | PR #1 | 設計文件仍寫 skill 副本由「另一個同步 PR」更新，實際已併入 PR-1 | PR 審查 | 設計 | 否 | 打磨型 | 描述過時，不影響行為 | 否 | 否 | N-3 | https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | 設計 v0.5 12.4 |
 | D-PR1-47 | PR #1 | PR 說明「## 作者」沒有列出設計 agent 的工作階段 | PR 審查 | PR 說明與紀錄 | 否 | 修正型 | 未列出的作者不會被 review-gate 排除；本 PR 時 review-gate 尚未生效 | 否 | 否 | N-4 (a) | https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | 設計 v0.5 12.4 改為多角色列出全部工作階段 |
-| D-PR1-48 | PR #1 | workflow.md 升為 v0.2，狀態欄仍寫 v0.1 已確認 | PR 審查 | skill 與流程文件 | 否 | 修正型 | 確認狀態與版本不符 | 否 | 否 | N-4 (b) | https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | workflow.md v0.3 表頭補記（PR #10，產品負責人 2026-12-02 核對） |
+| D-PR1-48 | PR #1 | workflow.md 升為 v0.2，狀態欄仍寫 v0.1 已確認 | PR 審查 | skill 與流程文件 | 否 | 修正型 | 確認狀態與版本不符 | 否 | 否 | N-4 (b) | https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | workflow.md v0.3（PR #10）表頭補記「v0.2 產品負責人已於對話中確認……待產品負責人核對」；產品負責人 2026-12-02 17:22 於對話中確認（研究者日誌第 70 列），但版本庫表頭至今仍寫「待產品負責人核對」，未更新（部分處理） |
 | D-PR1-49 | PR #1 | 需求文件升為 v1.1，表頭日期仍為 2026-11-04 | PR 審查 | 需求 | 否 | 打磨型 | 只影響可讀性 | 否 | 否 | N-4 (c) | https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | 未修正（需求文件表頭日期至今仍為 2026-11-04） |
 | D-PR1-50 | PR #1 | 統籌 agent 修訂了需求文件，但 PR 說明的 skill 表沒有 requirements-spec | PR 審查 | PR 說明與紀錄 | 否 | 修正型 | 不符 workflow.md 4.4（pr-body 只要求至少列 agent-dev-workflow） | 否 | 否 | N-5 | https://github.com/jfldja/memory-game/pull/1#issuecomment-6735812315 | 之後的 PR 說明列出 requirements-spec（PR #3 起） |
 | D-PR3-1 | PR #3 的設計文件（設計 v0.5 獨立審查，PR #3 開啟前） | M-1：執行結果檢查堵不住「執行了但沒有驗證」的驗收；骨架改一字即可通過 PR-7 | 設計審查 | 設計 | 否 | 阻擋型 | (b) 零斷言或空本體的測試可通過 | 否 | 是 | 修正型 | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/design-review.md（設計審查第 3 輪 v0.5，2026-11-09） M-1 | 設計 v0.5（README 第 5 輪，commit f4ab877）；隨 PR #3 合併 |
@@ -188,8 +189,8 @@
 | D-PR4-11 | PR #4 | 引號中含 > 的屬性（純 ASCII）是同一缺陷的第二個缺口 | 無法判斷：設計 agent 在後續修訂中發現本階段已交付（已送審或已簽核）的產出有誤；「作者自我檢查」限交付前，「設計審查」限獨立審查，表中沒有對應關卡 | 設計 | 否 | 阻擋型 | (b) 同上 | 否 | 是 | — | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/README.md（第 4 節第 10 輪）「設計 agent 修正時發現」 | 設計 v0.6.3（N10～N12） |
 | D-PR4-12 | PR #4 | detection.mjs 的 X4 以原字元 U+2800 寫在原始碼中 | PR 審查 | 實作 | 否 | 打磨型 | 不影響判定，只影響審查可讀性 | 否 | 是 | 「嚴重度：低（不影響判定）」 | https://github.com/jfldja/memory-game/pull/4#issuecomment-6790734907 | PR #4 實作（改為跳脫序列） |
 | D-PR4-13 | PR #4 | PR 說明的 software-design-phase 版本號為 1.8，SKILL.md 已升為 1.9 | PR 說明檢查 | PR 說明與紀錄 | 否 | 修正型 | 說明與 skill 版本不符；只擋本 PR | 是 | 否 | — | pr-body 執行 https://github.com/jfldja/memory-game/actions/runs/42986457990 （d2ac022）與 42987111032（b5288e4），訊息「software-design-phase 的版本號應為 "1.9"……實際為 "1.8"」 | 更新 PR 說明後 pr-body 重跑通過 |
-| D-PR5-1 | PR #5（探測 PR B） | ci.yml 沒有逾時；e2e (webkit) 卡在 Ubuntu 系統套件下載（AWS 鏡像極慢） | 平台觀察 | 實作 | 是 | 修正型 | 只讓部分執行卡住或需重跑；卡住時 PR 最長 6 小時無法合併 | 否 | 是 | — | https://github.com/jfldja/memory-game/pull/5#issuecomment-6971298253「附帶發現」；執行 https://github.com/jfldja/memory-game/actions/runs/44251453907 第 1 次嘗試（cancelled） | DQ-15 採 (g′)＋(c)＋(a)＋(e)；PR #8 |
-| D-PR6-1 | PR #6（探測 PR C） | scripts/ 6 支腳本的直接執行判斷不容忍符號連結，經符號連結執行時什麼都不做並以 0 結束（D-macOS） | 驗收測試 | 實作 | 否 | 阻擋型 | (b) 檢查腳本經符號連結路徑執行時靜默通過 | 否 | 是 | 「缺陷 D-macOS（實作）」 | 執行 https://github.com/jfldja/memory-game/actions/runs/44258209548 （e522f9e，AC-EQ-9 第 1 個測試：建置沒有產生 dist/）；原因由統籌 agent 調查，見 https://github.com/jfldja/memory-game/pull/6#issuecomment-6972345639 | PR #8 實作（spec.md 12.7.5） |
+| D-PR5-1 | PR #5（探測 PR B） | ci.yml 沒有逾時；e2e (webkit) 卡在 Ubuntu 系統套件下載（AWS 鏡像極慢） | 平台觀察 | 實作 | 是 | 修正型 | 只讓部分執行卡住或需重跑；卡住時 PR 最長 6 小時無法合併 | 否 | 是 | 設計 README 第 11 輪判為「設計遺漏」（源頭依 9.4 (3) 的例子記為實作） | https://github.com/jfldja/memory-game/pull/5#issuecomment-6971298253「附帶發現」；執行 https://github.com/jfldja/memory-game/actions/runs/44251453907 第 1 次嘗試（cancelled） | DQ-15 採 (g′)＋(c)＋(a)＋(e)；PR #8 |
+| D-PR6-1 | PR #6（探測 PR C） | scripts/ 6 支腳本的直接執行判斷不容忍符號連結，經符號連結執行時什麼都不做並以 0 結束（D-macOS） | 平台觀察 | 實作 | 否 | 阻擋型 | (b) 檢查腳本經符號連結路徑執行時靜默通過 | 否 | 是 | 「缺陷 D-macOS（實作）」 | 執行 https://github.com/jfldja/memory-game/actions/runs/44258209548 （e522f9e，e2e (webkit)）：失敗訊息只有 AC-EQ-9 第 1 個測試的 toBeVisible() failed／element(s) not found，沒有指向建置或符號連結；統籌 agent 加診斷步驟並在 Linux 重現後才找到原因，見 https://github.com/jfldja/memory-game/pull/6#issuecomment-6972345639。依 9.4 (1)，失敗訊息沒有指向缺陷、要讀日誌才知道原因，記為平台觀察（排在「統籌 agent」之前） | PR #8 實作（spec.md 12.7.5） |
 | D-PR8-1 | PR #8 | M12 舉的 serve 必然失敗輸入（不存在的目錄）實際不會失敗 | 下游 agent 回報 | 設計 | 否 | 修正型 | 照例子寫的測試會卡住或比對不到失敗；有替代輸入 | 否 | 是 | — | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/README.md（第 4 節第 13 輪） 回報 1 | 設計 v0.7.1；implementation-phase 0.6 |
 | D-PR8-2 | PR #8 | 「tests/unit/ 為空即失敗」未寫結束碼與規則所在層次 | 下游 agent 回報 | 設計 | 否 | 修正型 | 設計遺漏；實作的讀法被採用 | 否 | 是 | — | https://github.com/jfldja/memory-game/blob/b7ff7d4/docs/design/README.md（第 4 節第 13 輪） 回報 2 | 設計 v0.7.1 12.7.5 第 1 點 |
 
@@ -214,12 +215,10 @@
 | 設計審查 | 48 |
 | 下游 agent 回報 | 16 |
 | PR 審查 | 12 |
-| 無法判斷 | 4 |
-| 作者自我檢查 | 2 |
+| 無法判斷 | 6 |
+| 平台觀察 | 2 |
 | 驗收測試撰寫 | 1 |
 | PR 說明檢查 | 1 |
-| 平台觀察 | 1 |
-| 驗收測試 | 1 |
 | 合計 | 86 |
 
 **依源頭階段**
@@ -258,14 +257,14 @@
 | 設計審查 | 16 | 22 | 9 | 1 |
 | 下游 agent 回報 | 4 | 11 | 1 | 0 |
 | PR 審查 | 6 | 3 | 3 | 0 |
-| 無法判斷 | 2 | 0 | 2 | 0 |
-| 作者自我檢查 | 0 | 1 | 1 | 0 |
-| PR 說明檢查 | 0 | 1 | 0 | 0 |
-| 平台觀察 | 0 | 1 | 0 | 0 |
+| 無法判斷 | 2 | 1 | 3 | 0 |
+| 平台觀察 | 1 | 1 | 0 | 0 |
 | 驗收測試撰寫 | 1 | 0 | 0 | 0 |
-| 驗收測試 | 1 | 0 | 0 | 0 |
+| PR 說明檢查 | 0 | 1 | 0 | 0 |
 
 擋住合併：2 個；發生在把關機制內：45 個；外部因素：1 個；嚴重度與審查紀錄原用語不同：27 個（只計原用語為三級名稱者）。
+
+嚴重度為「無法判斷」的 1 列（D-PR1-22）的疑義在於是否算缺陷，仍計入上面的合計；分析時可排除。
 
 ## 6. 不列為缺陷的觀察
 
@@ -282,7 +281,9 @@
 
 ## 7. 套用 v0.3 規則時遇到的問題（給研究者）
 
-- **設計 agent 在後續修訂中發現自己階段已交付的錯誤**，9.4 (1) 沒有對應關卡：「作者自我檢查」限交付前，「設計審查」限獨立審查。本檔把這 4 個缺陷的發現關卡記為「無法判斷」並附理由（D-PR3-15、D-PR4-1、D-PR4-2、D-PR4-11）。若要歸類，需在 9.4 新增一列或修改「作者自我檢查」的定義；依 9.5，PR-2 之後的紀錄不受影響，已記錄的數據不依新規則改寫。
+- **設計 agent 在後續修訂中發現自己階段已交付（已送審或已簽核）的錯誤**，9.4 (1) 沒有對應關卡：「作者自我檢查」限交付前，「設計審查」限獨立審查。設計階段送審後、簽核前的修訂也一樣處理。本檔把這 6 個缺陷的發現關卡記為「無法判斷」並附理由（D-PR1-29、D-PR1-40、D-PR3-15、D-PR4-1、D-PR4-2、D-PR4-11）。若要歸類，需在 9.4 新增一列或修改「作者自我檢查」的定義；依 9.5，PR-2 之後的紀錄不受影響，已記錄的數據不依新規則改寫。
+- **「下游 agent 回報」的範圍。** 9.4 的定義是下游 agent「停下回報」。PR #1 的實作 agent 沒有停下，而是把發現的設計問題寫在 PR 說明的「已知、留待後續 PR 的設計問題」（D-PR1-41～44）；本檔仍記為「下游 agent 回報」（發現者是下游、方式是回報），沒有另立關卡。
+- **分類者兼作者造成的少算。** 統籌 agent 是分類者，也是 PR #1～#7、#9 的作者之一。統籌 agent 自己的錯誤若在對話中當場被產品負責人指出、當場改正，沒有留下 PR 上的紀錄，就不會出現在本檔；派工指令的錯誤依 9.4 的定義（不在列出的產出中）也不計（第 6 節）。所以依定義，統籌 agent 的錯誤在結構上會少算。審查 agent（reviewer-research-20261202）抽查後沒有發現為偏向自己而調整分類的情況，但第 4 節有兩處是審查指出後才更正（D-PR1-48 的處理方式、D-PR6-1 的發現關卡）。
 - **設計階段（PR 開啟前）的缺陷** 依 9.2 本應只記在 PR 上；本檔掛在合併該版設計的 PR 下，並以「場合」欄區分。分析時可依此欄排除。
 - **(5) 擋住合併** 對設計階段的缺陷不適用（它擋的是設計簽核而非合併），本檔一律記「否」；設計審查是否擋住簽核，可由 design-review.md 的總評判斷（第 1 輪「不建議直接交產品負責人簽核」）。
 - **阻擋型 (b)「讓某道把關漏判」** 使多數「檢查可被繞過」的缺陷都成為阻擋型，即使審查者評為「低」或「打磨型」（例如設計審查第 1 輪 P-8、第 3 輪 P-2）。這是 v0.3 定義的直接結果，已在「原用語」欄保留審查者的判斷。
