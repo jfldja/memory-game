@@ -6,11 +6,11 @@ import { spawnSync } from 'node:child_process';
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import acceptanceReporter, { collectResults } from '../../scripts/acceptance-reporter.mjs';
 import PwReporter from '../../scripts/acceptance-reporter-pw.mjs';
 
-const REPORTER = fileURLToPath(new URL('../../scripts/acceptance-reporter.mjs', import.meta.url));
+// --test-reporter 的值以 import() 的規則解析；Windows 的絕對路徑會被當成協定，因此傳 file:// 網址（spec.md 12.8.2）
+const REPORTER = new URL('../../scripts/acceptance-reporter.mjs', import.meta.url).href;
 const CWD = '/repo';
 const F = '/repo/tests/acceptance/unit/x.test.mjs';
 const ev = (type, data) => ({ type, data: { file: F, ...data } });
